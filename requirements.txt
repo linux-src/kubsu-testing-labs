@@ -1,0 +1,5 @@
+-r lab10/app/requirements.txt
+matplotlib
+playwright==1.64.1
+PyAutoGUI==0.9.54
+Pillow

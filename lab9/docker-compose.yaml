@@ -1,0 +1,27 @@
+# ЛР 9: Grafana + PostgreSQL с базой StudentsDB из ЛР 6.
+# Запуск: docker compose up -d  →  Grafana на http://127.0.0.1:3000 (admin/admin)
+services:
+  grafana:
+    image: grafana/grafana:12.2.0
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    volumes:
+      - grafana-data:/var/lib/grafana
+
+  # PostgreSQL в отдельном контейнере: Grafana обращается к нему по имени сервиса «postgres».
+  # Порт 5432 открыт и на хосте — к этой же базе подключается приложение из ЛР 6 (пароль 123, как в его коде).
+  postgres:
+    image: postgres:16
+    ports:
+      - "127.0.0.1:5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=123
+    volumes:
+      - ./initdb:/docker-entrypoint-initdb.d:ro    # TestDB.sql выполняется при первом запуске
+      - pg-data:/var/lib/postgresql/data
+
+volumes:
+  grafana-data:
+  pg-data:

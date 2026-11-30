@@ -1,0 +1,63 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ЛР10: тесты API",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "unittest",
+      "args": ["-v", "tests.py"],
+      "cwd": "${workspaceFolder}/lab10/app",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ЛР1–3: открытый сценарий Playwright (Python)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${file}",
+      "cwd": "${fileDirname}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ЛР4: тесты Playwright (JavaScript)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/lab4/node_modules/@playwright/test/cli.js",
+      "args": ["test", "--workers=1"],
+      "cwd": "${workspaceFolder}/lab4",
+      "autoAttachChildProcesses": true,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ЛР7: локальный FastAPI",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "uvicorn",
+      "args": ["main:app", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}/lab7",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ЛР8: сеть Петри",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/lab8/petri.py",
+      "cwd": "${workspaceFolder}/lab8",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ЛР10: локальный FastAPI",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "uvicorn",
+      "args": ["main:app", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}/lab10/app",
+      "console": "integratedTerminal"
+    }
+  ]
+}

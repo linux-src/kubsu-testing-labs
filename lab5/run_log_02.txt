@@ -1,0 +1,2 @@
+В файле: 'Hello from pyautogui!\nLab 5 autotest.\n'
+PASS

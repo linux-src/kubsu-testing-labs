@@ -1,0 +1,27 @@
+OK   01_text_input.js
+       PASS: кнопка называется Autotest
+OK   02_scrollbars.js
+       До прокрутки видна: false
+       После прокрутки видна: true
+       PASS: по кнопке кликнули
+OK   03_dynamic_table.js
+       В таблице: 2.4% | в подписи: 2.4%
+       PASS: значения совпадают
+OK   04_progress_bar.js
+       Остановлено на 75%. Result: 0, duration: 22871
+OK   05_visibility.js
+       removedButton        → удалена из DOM
+       zeroWidthButton      → нулевой размер
+       overlappedButton     → перекрыта элементом #hidingLayer
+       transparentButton    → opacity: 0
+       invisibleButton      → visibility: hidden
+       notdisplayedButton   → display: none
+       offscreenButton      → за пределами экрана
+OK   06_animated_button.js
+       Moving Target clicked. It's class name is 'btn btn-primary'
+       PASS: класс без spin
+OK   07_disabled_input.js
+       Поле заблокировано: true
+       Поле стало доступно через 5026 мс
+       Value changed to: Autotest
+Итого: 7/7

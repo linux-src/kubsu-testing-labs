@@ -1,0 +1,55 @@
+XPath  1: OK  //plate
+XPath  2: OK  //bento
+XPath  3: OK  //*[@id='fancy']
+XPath  4: OK  //plate/apple
+XPath  5: OK  //*[@id='fancy']/pickle
+XPath  6: OK  //*[contains(@class,'small')]
+XPath  7: OK  //orange[contains(@class,'small')]
+XPath  8: OK  //bento/orange[contains(@class,'small')]
+XPath  9: OK  //plate|//bento
+XPath 10: OK  //plate/*
+XPath 11: OK  //plate/following-sibling::apple
+XPath 12: OK  (//pickle)[3]
+XPath 13: OK  //plate/apple
+XPath 14: OK  //plate/*[last()]
+XPath 15: OK  //*[@for]
+XPath 16: OK  //plate[@for]
+XPath 17: OK  //*[@for='Vitaly']
+XPath 18: OK  //*[starts-with(@for,'Sa')]
+XPath 19: OK  //*[substring(@for, string-length(@for) - string-length('ato') + 1) = 'ato']
+XPath 20: OK  //plate[@id='fancy']/preceding-sibling::apple
+XPath 21: OK  //pickle/parent::plate
+XPath Diner: 21 / 21
+CSS    1: OK  plate
+CSS    2: OK  bento
+CSS    3: OK  #fancy
+CSS    4: OK  plate apple
+CSS    5: OK  #fancy pickle
+CSS    6: OK  .small
+CSS    7: OK  orange.small
+CSS    8: OK  bento orange.small
+CSS    9: OK  plate, bento
+CSS   10: OK  *
+CSS   11: OK  plate *
+CSS   12: OK  plate + apple
+CSS   13: OK  bento ~ pickle
+CSS   14: OK  plate > apple
+CSS   15: OK  plate :first-child
+CSS   16: OK  plate :only-child
+CSS   17: OK  .small:last-child
+CSS   18: OK  :nth-child(3)
+CSS   19: OK  bento:nth-last-child(3)
+CSS   20: OK  apple:first-of-type
+CSS   21: OK  plate:nth-of-type(even)
+CSS   22: OK  plate:nth-of-type(2n+3)
+CSS   23: OK  apple:only-of-type
+CSS   24: OK  .small:last-of-type
+CSS   25: OK  bento:empty
+CSS   26: OK  apple:not(.small)
+CSS   27: OK  [for]
+CSS   28: OK  plate[for]
+CSS   29: OK  [for='Vitaly']
+CSS   30: OK  [for^='Sa']
+CSS   31: OK  [for$='ato']
+CSS   32: OK  [for*='obb']
+CSS Diner: 32 / 32

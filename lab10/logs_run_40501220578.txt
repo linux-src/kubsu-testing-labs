@@ -1,0 +1,40 @@
+Run tests | ^[[36;1mcoverage run -m unittest -v tests.py^[[0m
+Run tests | shell: /usr/bin/bash -e {0}
+Run tests | env:
+Run tests |   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+Run tests |   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+Run tests | ##[endgroup]
+Run tests | test_about (tests.AppTests.test_about) ... ok
+Run tests | test_hello (tests.AppTests.test_hello) ... ok
+Run tests | test_multiply (tests.AppTests.test_multiply) ... FAIL
+Run tests | test_notfound (tests.AppTests.test_notfound) ... ok
+Run tests | test_root_returns_html (tests.AppTests.test_root_returns_html) ... ok
+Run tests | test_sum (tests.AppTests.test_sum) ... ok
+Run tests | test_user_by_id (tests.AppTests.test_user_by_id) ... ok
+Run tests | test_user_by_id_not_a_number (tests.AppTests.test_user_by_id_not_a_number) ... ok
+Run tests | test_users_missing_param (tests.AppTests.test_users_missing_param) ... ok
+Run tests | test_users_query (tests.AppTests.test_users_query) ... ok
+Run tests | 
+Run tests | ======================================================================
+Run tests | FAIL: test_multiply (tests.AppTests.test_multiply)
+Run tests | ----------------------------------------------------------------------
+Run tests | Traceback (most recent call last):
+Run tests |   File "/home/runner/work/kubsu-testing-lab10/kubsu-testing-lab10/tests.py", line 51, in test_multiply
+Run tests |     self.assertEqual(response.json(), {"result": 20})
+Run tests | AssertionError: {'result': 9.0} != {'result': 20}
+Run tests | - {'result': 9.0}
+Run tests | ?            ^^
+Run tests | 
+Run tests | + {'result': 20}
+Run tests | ?            ^
+Run tests | 
+Run tests | 
+Run tests | ----------------------------------------------------------------------
+Run tests | Ran 10 tests in 0.056s
+Run tests | 
+Run tests | FAILED (failures=1)
+Run tests | ##[error]Process completed with exit code 1.

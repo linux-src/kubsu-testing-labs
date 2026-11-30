@@ -1,0 +1,374 @@
+2026-10-27 17:19:46,888 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-10-27 17:19:46,903 INFO o.a.j.JMeter: Loading user properties from: /home/aleksey/Applications/apache-jmeter-5.6.3/bin/user.properties
+2026-10-27 17:19:46,903 INFO o.a.j.JMeter: Loading system properties from: /home/aleksey/Applications/apache-jmeter-5.6.3/bin/system.properties
+2026-10-27 17:19:46,904 INFO o.a.j.JMeter: Setting JMeter property: protocol=https
+2026-10-27 17:19:46,904 INFO o.a.j.JMeter: Setting JMeter property: host=zhuk.k-lab.su
+2026-10-27 17:19:46,904 INFO o.a.j.JMeter: Setting JMeter property: port=443
+2026-10-27 17:19:46,904 INFO o.a.j.JMeter: Setting JMeter property: users_api=0
+2026-10-27 17:19:46,904 INFO o.a.j.JMeter: Setting JMeter property: rampup=100
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: Version 5.6.3
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: java.version=21.0.12.1
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: os.name=Linux
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: os.arch=amd64
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: os.version=7.0.0-38-generic
+2026-10-27 17:19:46,908 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-10-27 17:19:46,909 INFO o.a.j.JMeter: java.awt.headless=true
+2026-10-27 17:19:46,909 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-10-27 17:19:46,909 INFO o.a.j.JMeter: Available Processors =8
+2026-10-27 17:19:46,917 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-10-27 17:19:46,918 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-10-27 17:19:46,918 INFO o.a.j.JMeter: JMeterHome=/home/aleksey/Applications/apache-jmeter-5.6.3
+2026-10-27 17:19:46,918 INFO o.a.j.JMeter: user.dir  =/home/aleksey/Projects/KubSU/testing/lab7
+2026-10-27 17:19:46,918 INFO o.a.j.JMeter: PWD       =/home/aleksey/Projects/KubSU/testing/lab7
+2026-10-27 17:19:46,919 INFO o.a.j.JMeter: IP: 127.0.1.1 Name: aleksey-Nitro-AN515-54 FullName: aleksey-Nitro-AN515-54
+2026-10-27 17:19:46,928 INFO o.a.j.s.FileServer: Default base='/home/aleksey/Projects/KubSU/testing/lab7'
+2026-10-27 17:19:46,930 INFO o.a.j.s.FileServer: Set new base='/home/aleksey/Projects/KubSU/testing/lab7'
+2026-10-27 17:19:47,116 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-10-27 17:19:47,139 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-10-27 17:19:47,143 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-10-27 17:19:47,145 INFO o.a.j.s.SaveService: Loading file: load_test.jmx
+2026-10-27 17:19:47,201 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-27 17:19:47,201 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-27 17:19:47,201 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-27 17:19:47,201 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-27 17:19:47,201 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-10-27 17:19:47,201 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-10-27 17:19:47,226 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-10-27 17:19:47,234 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-10-27 17:19:47,235 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-10-27 17:19:47,235 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-10-27 17:19:47,239 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-10-27 17:19:47,239 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-10-27 17:19:47,292 INFO o.a.j.JMeter: Running test (1793110787292)
+2026-10-27 17:19:47,306 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 100 пользователей × 10 итераций
+2026-10-27 17:19:47,307 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group 100 пользователей × 10 итераций.
+2026-10-27 17:19:47,307 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-10-27 17:19:47,307 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=100 delayedStart=false
+2026-10-27 17:19:47,378 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-1
+2026-10-27 17:19:47,390 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-10-27 17:19:47,391 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-10-27 17:19:47,452 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = aleksey-Nitro-AN515-54
+2026-10-27 17:19:47,456 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-10-27 17:19:47,457 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-10-27 17:19:47,457 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-10-27 17:19:47,457 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-10-27 17:19:47,458 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-10-27 17:19:47,715 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2026-10-27 17:19:47,725 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-10-27 17:19:47,725 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-10-27 17:19:47,971 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2026-10-27 17:19:47,973 INFO o.a.j.u.SSLManager: KeyStore created OK
+2026-10-27 17:19:47,973 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2026-10-27 17:19:48,377 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-2
+2026-10-27 17:19:49,377 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-3
+2026-10-27 17:19:50,373 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-4
+2026-10-27 17:19:51,384 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-5
+2026-10-27 17:19:52,378 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-6
+2026-10-27 17:19:53,373 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-7
+2026-10-27 17:19:54,372 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-8
+2026-10-27 17:19:55,372 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-9
+2026-10-27 17:19:56,379 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-10
+2026-10-27 17:19:57,369 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-11
+2026-10-27 17:19:58,372 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-12
+2026-10-27 17:19:59,375 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-13
+2026-10-27 17:20:00,371 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-14
+2026-10-27 17:20:01,374 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-15
+2026-10-27 17:20:02,213 INFO o.a.j.r.Summariser: summary +     28 in 00:00:15 =    1.9/s Avg:  2815 Min:   820 Max:  3851 Err:    28 (100.00%) Active: 15 Started: 15 Finished: 0
+2026-10-27 17:20:02,370 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-16
+2026-10-27 17:20:03,359 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-17
+2026-10-27 17:20:04,367 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-18
+2026-10-27 17:20:05,370 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-19
+2026-10-27 17:20:06,368 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-20
+2026-10-27 17:20:07,367 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-21
+2026-10-27 17:20:08,371 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-22
+2026-10-27 17:20:09,368 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-23
+2026-10-27 17:20:10,360 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-24
+2026-10-27 17:20:11,360 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-25
+2026-10-27 17:20:12,369 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-26
+2026-10-27 17:20:13,357 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-27
+2026-10-27 17:20:14,364 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-28
+2026-10-27 17:20:15,368 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-29
+2026-10-27 17:20:16,366 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-30
+2026-10-27 17:20:17,357 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-31
+2026-10-27 17:20:18,362 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-32
+2026-10-27 17:20:19,356 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-33
+2026-10-27 17:20:20,362 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-34
+2026-10-27 17:20:20,722 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-1
+2026-10-27 17:20:20,722 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-1
+2026-10-27 17:20:20,725 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-2
+2026-10-27 17:20:20,726 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-2
+2026-10-27 17:20:21,356 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-35
+2026-10-27 17:20:22,353 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-36
+2026-10-27 17:20:23,351 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-37
+2026-10-27 17:20:23,873 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-4
+2026-10-27 17:20:23,873 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-4
+2026-10-27 17:20:23,947 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-5
+2026-10-27 17:20:23,947 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-5
+2026-10-27 17:20:23,948 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-3
+2026-10-27 17:20:23,948 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-3
+2026-10-27 17:20:24,358 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-38
+2026-10-27 17:20:25,353 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-39
+2026-10-27 17:20:26,360 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-40
+2026-10-27 17:20:26,945 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-10
+2026-10-27 17:20:26,945 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-7
+2026-10-27 17:20:26,945 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-10
+2026-10-27 17:20:26,945 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-7
+2026-10-27 17:20:27,021 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-6
+2026-10-27 17:20:27,021 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-6
+2026-10-27 17:20:27,023 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-8
+2026-10-27 17:20:27,023 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-8
+2026-10-27 17:20:27,352 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-41
+2026-10-27 17:20:28,361 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-42
+2026-10-27 17:20:29,359 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-43
+2026-10-27 17:20:29,990 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-11
+2026-10-27 17:20:29,990 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-11
+2026-10-27 17:20:29,995 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-12
+2026-10-27 17:20:29,995 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-12
+2026-10-27 17:20:30,060 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-9
+2026-10-27 17:20:30,060 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-9
+2026-10-27 17:20:30,060 INFO o.a.j.r.Summariser: summary +    225 in 00:00:28 =    8.1/s Avg:  3309 Min:   971 Max:  6215 Err:   225 (100.00%) Active: 32 Started: 43 Finished: 11
+2026-10-27 17:20:30,061 INFO o.a.j.r.Summariser: summary =    253 in 00:00:43 =    5.9/s Avg:  3254 Min:   820 Max:  6215 Err:   253 (100.00%)
+2026-10-27 17:20:30,356 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-44
+2026-10-27 17:20:31,360 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-45
+2026-10-27 17:20:32,346 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-46
+2026-10-27 17:20:33,058 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-14
+2026-10-27 17:20:33,058 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-18
+2026-10-27 17:20:33,058 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-18
+2026-10-27 17:20:33,058 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-14
+2026-10-27 17:20:33,060 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-17
+2026-10-27 17:20:33,061 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-17
+2026-10-27 17:20:33,136 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-13
+2026-10-27 17:20:33,136 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-16
+2026-10-27 17:20:33,136 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-13
+2026-10-27 17:20:33,137 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-16
+2026-10-27 17:20:33,140 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-15
+2026-10-27 17:20:33,140 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-15
+2026-10-27 17:20:33,343 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-47
+2026-10-27 17:20:34,344 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-48
+2026-10-27 17:20:35,344 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-49
+2026-10-27 17:20:36,240 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-20
+2026-10-27 17:20:36,240 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-20
+2026-10-27 17:20:36,242 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-19
+2026-10-27 17:20:36,242 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-19
+2026-10-27 17:20:36,343 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-50
+2026-10-27 17:20:37,344 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-51
+2026-10-27 17:20:38,353 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-52
+2026-10-27 17:20:39,352 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-53
+2026-10-27 17:20:39,362 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-21
+2026-10-27 17:20:39,362 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-21
+2026-10-27 17:20:39,444 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-23
+2026-10-27 17:20:39,444 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-23
+2026-10-27 17:20:39,444 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-22
+2026-10-27 17:20:39,445 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-22
+2026-10-27 17:20:40,339 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-54
+2026-10-27 17:20:41,348 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-55
+2026-10-27 17:20:42,338 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-56
+2026-10-27 17:20:42,406 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-25
+2026-10-27 17:20:42,407 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-25
+2026-10-27 17:20:42,417 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-24
+2026-10-27 17:20:42,417 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-24
+2026-10-27 17:20:43,337 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-57
+2026-10-27 17:20:44,336 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-58
+2026-10-27 17:20:45,334 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-59
+2026-10-27 17:20:45,681 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-27
+2026-10-27 17:20:45,681 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-27
+2026-10-27 17:20:45,686 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-28
+2026-10-27 17:20:45,687 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-28
+2026-10-27 17:20:45,691 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-26
+2026-10-27 17:20:45,691 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-26
+2026-10-27 17:20:46,333 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-60
+2026-10-27 17:20:47,340 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-61
+2026-10-27 17:20:48,327 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-62
+2026-10-27 17:20:48,674 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-29
+2026-10-27 17:20:48,675 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-29
+2026-10-27 17:20:48,685 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-31
+2026-10-27 17:20:48,685 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-31
+2026-10-27 17:20:48,688 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-30
+2026-10-27 17:20:48,688 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-30
+2026-10-27 17:20:49,324 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-63
+2026-10-27 17:20:50,334 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-64
+2026-10-27 17:20:51,328 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-65
+2026-10-27 17:20:51,875 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-33
+2026-10-27 17:20:51,875 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-33
+2026-10-27 17:20:51,877 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-35
+2026-10-27 17:20:51,877 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-35
+2026-10-27 17:20:51,878 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-34
+2026-10-27 17:20:51,878 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-34
+2026-10-27 17:20:51,879 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-32
+2026-10-27 17:20:51,879 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-32
+2026-10-27 17:20:52,330 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-66
+2026-10-27 17:20:53,330 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-67
+2026-10-27 17:20:54,334 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-68
+2026-10-27 17:20:54,995 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-36
+2026-10-27 17:20:54,995 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-36
+2026-10-27 17:20:54,997 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-37
+2026-10-27 17:20:54,997 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-37
+2026-10-27 17:20:54,998 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-38
+2026-10-27 17:20:54,998 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-38
+2026-10-27 17:20:55,318 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-69
+2026-10-27 17:20:56,318 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-70
+2026-10-27 17:20:57,325 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-71
+2026-10-27 17:20:58,018 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-40
+2026-10-27 17:20:58,019 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-40
+2026-10-27 17:20:58,023 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-41
+2026-10-27 17:20:58,023 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-41
+2026-10-27 17:20:58,023 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-39
+2026-10-27 17:20:58,023 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-39
+2026-10-27 17:20:58,330 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-72
+2026-10-27 17:20:59,329 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-73
+2026-10-27 17:21:00,328 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-74
+2026-10-27 17:21:01,149 INFO o.a.j.r.Summariser: summary +    294 in 00:00:31 =    9.5/s Avg:  3215 Min:  2402 Max:  7688 Err:   294 (100.00%) Active: 33 Started: 74 Finished: 41
+2026-10-27 17:21:01,150 INFO o.a.j.r.Summariser: summary =    547 in 00:01:14 =    7.4/s Avg:  3233 Min:   820 Max:  7688 Err:   547 (100.00%)
+2026-10-27 17:21:01,152 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-44
+2026-10-27 17:21:01,152 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-44
+2026-10-27 17:21:01,153 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-43
+2026-10-27 17:21:01,153 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-43
+2026-10-27 17:21:01,153 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-42
+2026-10-27 17:21:01,153 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-42
+2026-10-27 17:21:01,327 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-75
+2026-10-27 17:21:02,326 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-76
+2026-10-27 17:21:03,323 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-77
+2026-10-27 17:21:04,295 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-47
+2026-10-27 17:21:04,295 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-47
+2026-10-27 17:21:04,326 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-78
+2026-10-27 17:21:04,365 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-46
+2026-10-27 17:21:04,365 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-46
+2026-10-27 17:21:04,365 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-45
+2026-10-27 17:21:04,366 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-45
+2026-10-27 17:21:05,323 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-79
+2026-10-27 17:21:06,312 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-80
+2026-10-27 17:21:07,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-81
+2026-10-27 17:21:08,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-82
+2026-10-27 17:21:09,307 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-83
+2026-10-27 17:21:10,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-84
+2026-10-27 17:21:10,436 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-50
+2026-10-27 17:21:10,436 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-50
+2026-10-27 17:21:10,508 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-49
+2026-10-27 17:21:10,508 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-49
+2026-10-27 17:21:10,509 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-48
+2026-10-27 17:21:10,509 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-48
+2026-10-27 17:21:10,511 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-51
+2026-10-27 17:21:10,511 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-51
+2026-10-27 17:21:11,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-85
+2026-10-27 17:21:12,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-86
+2026-10-27 17:21:13,310 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-87
+2026-10-27 17:21:13,611 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-52
+2026-10-27 17:21:13,611 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-53
+2026-10-27 17:21:13,611 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-53
+2026-10-27 17:21:13,612 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-52
+2026-10-27 17:21:14,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-88
+2026-10-27 17:21:15,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-89
+2026-10-27 17:21:16,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-90
+2026-10-27 17:21:16,579 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-54
+2026-10-27 17:21:16,580 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-54
+2026-10-27 17:21:16,653 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-55
+2026-10-27 17:21:16,653 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-55
+2026-10-27 17:21:16,653 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-56
+2026-10-27 17:21:16,654 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-56
+2026-10-27 17:21:17,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-91
+2026-10-27 17:21:18,310 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-92
+2026-10-27 17:21:19,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-93
+2026-10-27 17:21:19,685 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-59
+2026-10-27 17:21:19,685 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-59
+2026-10-27 17:21:19,688 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-57
+2026-10-27 17:21:19,688 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-57
+2026-10-27 17:21:19,688 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-58
+2026-10-27 17:21:19,689 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-58
+2026-10-27 17:21:20,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-94
+2026-10-27 17:21:21,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-95
+2026-10-27 17:21:22,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-96
+2026-10-27 17:21:23,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-97
+2026-10-27 17:21:24,308 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-98
+2026-10-27 17:21:25,309 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-99
+2026-10-27 17:21:25,925 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-60
+2026-10-27 17:21:25,926 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-60
+2026-10-27 17:21:25,927 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-61
+2026-10-27 17:21:25,927 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-61
+2026-10-27 17:21:25,929 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-62
+2026-10-27 17:21:25,929 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-62
+2026-10-27 17:21:26,307 INFO o.a.j.t.JMeterThread: Thread started: 100 пользователей × 10 итераций 1-100
+2026-10-27 17:21:28,994 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-65
+2026-10-27 17:21:28,995 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-65
+2026-10-27 17:21:28,999 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-63
+2026-10-27 17:21:28,999 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-63
+2026-10-27 17:21:32,066 INFO o.a.j.r.Summariser: summary +    279 in 00:00:31 =    9.0/s Avg:  3869 Min:  1200 Max:  8180 Err:   279 (100.00%) Active: 36 Started: 100 Finished: 64
+2026-10-27 17:21:32,067 INFO o.a.j.r.Summariser: summary =    826 in 00:01:45 =    7.9/s Avg:  3448 Min:   820 Max:  8180 Err:   826 (100.00%)
+2026-10-27 17:21:32,141 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-64
+2026-10-27 17:21:32,141 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-64
+2026-10-27 17:21:32,141 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-66
+2026-10-27 17:21:32,141 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-66
+2026-10-27 17:21:32,142 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-69
+2026-10-27 17:21:32,142 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-69
+2026-10-27 17:21:32,143 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-67
+2026-10-27 17:21:32,143 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-67
+2026-10-27 17:21:32,143 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-68
+2026-10-27 17:21:32,143 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-68
+2026-10-27 17:21:35,142 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-70
+2026-10-27 17:21:35,142 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-70
+2026-10-27 17:21:35,216 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-72
+2026-10-27 17:21:35,216 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-72
+2026-10-27 17:21:35,217 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-71
+2026-10-27 17:21:35,217 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-71
+2026-10-27 17:21:38,390 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-74
+2026-10-27 17:21:38,390 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-74
+2026-10-27 17:21:38,394 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-75
+2026-10-27 17:21:38,394 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-75
+2026-10-27 17:21:38,397 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-73
+2026-10-27 17:21:38,397 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-73
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-80
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-77
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-81
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-80
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-79
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-79
+2026-10-27 17:21:41,494 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-77
+2026-10-27 17:21:41,493 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-81
+2026-10-27 17:21:41,496 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-76
+2026-10-27 17:21:41,496 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-76
+2026-10-27 17:21:41,565 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-78
+2026-10-27 17:21:41,566 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-78
+2026-10-27 17:21:41,566 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-83
+2026-10-27 17:21:41,566 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-82
+2026-10-27 17:21:41,566 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-82
+2026-10-27 17:21:41,566 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-83
+2026-10-27 17:21:47,709 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-84
+2026-10-27 17:21:47,710 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-84
+2026-10-27 17:21:50,817 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-86
+2026-10-27 17:21:50,817 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-93
+2026-10-27 17:21:50,817 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-86
+2026-10-27 17:21:50,817 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-93
+2026-10-27 17:21:50,819 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-85
+2026-10-27 17:21:50,819 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-85
+2026-10-27 17:21:50,883 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-87
+2026-10-27 17:21:50,884 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-87
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-90
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-91
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-89
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-90
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-91
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-89
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-97
+2026-10-27 17:21:57,056 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-97
+2026-10-27 17:21:57,058 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-92
+2026-10-27 17:21:57,058 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-92
+2026-10-27 17:21:57,132 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-88
+2026-10-27 17:21:57,132 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-88
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-94
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-96
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-94
+2026-10-27 17:22:00,129 INFO o.a.j.r.Summariser: summary +    168 in 00:00:28 =    6.0/s Avg:  3594 Min:  2987 Max:  6248 Err:   168 (100.00%) Active: 6 Started: 100 Finished: 94
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-96
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-98
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-95
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-98
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-95
+2026-10-27 17:22:00,129 INFO o.a.j.r.Summariser: summary =    994 in 00:02:13 =    7.5/s Avg:  3472 Min:   820 Max:  8180 Err:   994 (100.00%)
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-100
+2026-10-27 17:22:00,129 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-100
+2026-10-27 17:22:03,201 INFO o.a.j.t.JMeterThread: Thread is done: 100 пользователей × 10 итераций 1-99
+2026-10-27 17:22:03,201 INFO o.a.j.t.JMeterThread: Thread finished: 100 пользователей × 10 итераций 1-99
+2026-10-27 17:22:03,202 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-10-27 17:22:03,204 INFO o.a.j.r.Summariser: summary +      6 in 00:00:03 =    2.0/s Avg:  3072 Min:  3069 Max:  3075 Err:     6 (100.00%) Active: 0 Started: 100 Finished: 100
+2026-10-27 17:22:03,204 INFO o.a.j.r.Summariser: summary =   1000 in 00:02:16 =    7.4/s Avg:  3470 Min:   820 Max:  8180 Err:  1000 (100.00%)

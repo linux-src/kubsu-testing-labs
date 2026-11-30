@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.coverage
+/lab4/playwright-report/
+/lab4/test-results/
+/lab6/build/
+/lab7/results/run.*/
+/lab7/jmeter.log
+/lab7/uvicorn_check.log

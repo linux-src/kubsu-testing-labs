@@ -1,0 +1,11 @@
+google.com ошибка: Page.wait_for_selector: Timeout 150000ms exceeded.
+Call log:
+  - waiting for locator("text=Performance grade") to be vis
+ya.ru Performance grade | B88 | Page size | 268.5 KB | Load time | 712 ms | Requests | 16 | Improve page performance | GRADE	SUGGESTION | F45	Compress components with gzip |  | E56	Add Expires headers |  | B85	Use cookie-free domains |  | B90	Avoid URL redirects |  | A96	Make fewer HTTP requests |  | A100
+github.com Performance grade | C79 | Page size | 3.4 MB | Load time | 415 ms | Requests | 55 | Improve page performance | GRADE	SUGGESTION | F0	Compress components with gzip |  | F8	Make fewer HTTP requests |  | B89	Add Expires headers |  | A100	Use cookie-free domains |  | A100	Put CSS at top |  | A100	Reduce
+about.gitlab.com Performance grade | B88 | Page size | 1.7 MB | Load time | 1.09 s | Requests | 49 | Improve page performance | GRADE	SUGGESTION | F23	Add Expires headers |  | A92	Make fewer HTTP requests |  | A100	Compress components with gzip |  | A100	Use cookie-free domains |  | A100	Put CSS at top |  | A100	Red
+habr.com Performance grade | D65 | Page size | 9.2 MB | Load time | 2.05 s | Requests | 120 | Improve page performance | GRADE	SUGGESTION | F0	Compress components with gzip |  | F0	Use cookie-free domains |  | F0	Add Expires headers |  | F0	Make fewer HTTP requests |  | F50	Reduce DNS lookups |  | C80	Avoid 
+student-performance.k-lab.su Performance grade | A99 | Page size | 1.5 KB | Load time | 430 ms | Requests | 2 | Improve page performance | GRADE	SUGGESTION | B89	Compress components with gzip |  | A100	Use cookie-free domains |  | A100	Put CSS at top |  | A100	Reduce DNS lookups |  | A100	Remove duplicate JavaScript and CSS |  
+zhuk.k-lab.su ошибка: Page.wait_for_selector: Timeout 150000ms exceeded.
+Call log:
+  - waiting for locator("text=Performance grade") to be vis

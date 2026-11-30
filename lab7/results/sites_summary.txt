@@ -1,0 +1,40 @@
+=== google.com
+summary =    473 in 00:00:50 =    9.5/s Avg:   490 Min:   290 Max:  1695 Err:     0 (0.00%)
+summary =    774 in 00:01:20 =    9.7/s Avg:   479 Min:   287 Max:  1695 Err:     0 (0.00%)
+summary =   1000 in 00:01:43 =    9.7/s Avg:   475 Min:   287 Max:  1695 Err:     0 (0.00%)
+=== ya.ru
+summary =    283 in 00:00:34 =    8.3/s Avg:   897 Min:   310 Max:  3382 Err:     0 (0.00%)
+summary =    617 in 00:01:04 =    9.7/s Avg:   716 Min:   257 Max:  3382 Err:     0 (0.00%)
+summary =    907 in 00:01:34 =    9.7/s Avg:   626 Min:   246 Max:  3382 Err:     0 (0.00%)
+summary =   1000 in 00:01:44 =    9.6/s Avg:   614 Min:   246 Max:  3433 Err:     0 (0.00%)
+=== github.com
+summary =    430 in 00:00:47 =    9.1/s Avg:   928 Min:   257 Max:  2882 Err:     0 (0.00%)
+summary =    684 in 00:01:17 =    8.9/s Avg:  1073 Min:   257 Max:  4476 Err:     0 (0.00%)
+summary =   1000 in 00:01:42 =    9.8/s Avg:  1069 Min:    79 Max:  4476 Err:    65 (6.50%)
+=== about.gitlab.com
+summary =    314 in 00:00:33 =    9.7/s Avg:   247 Min:   143 Max:  1045 Err:     0 (0.00%)
+summary =    615 in 00:01:02 =    9.9/s Avg:   244 Min:   143 Max:  1045 Err:     0 (0.00%)
+summary =    913 in 00:01:32 =    9.9/s Avg:   251 Min:   139 Max:  1045 Err:     0 (0.00%)
+summary =   1000 in 00:01:41 =    9.9/s Avg:   249 Min:   139 Max:  1045 Err:     0 (0.00%)
+=== habr.com
+summary =    325 in 00:00:49 =    6.7/s Avg:  2355 Min:   777 Max: 14203 Err:     0 (0.00%)
+summary =    587 in 00:01:19 =    7.5/s Avg:  2783 Min:   777 Max: 16057 Err:     0 (0.00%)
+summary =    919 in 00:01:49 =    8.5/s Avg:  2793 Min:   733 Max: 16673 Err:     0 (0.00%)
+summary =    978 in 00:02:24 =    6.8/s Avg:  2924 Min:   733 Max: 16673 Err:     0 (0.00%)
+summary =    998 in 00:02:49 =    5.9/s Avg:  3020 Min:   733 Max: 17509 Err:     0 (0.00%)
+summary =   1000 in 00:02:58 =    5.6/s Avg:  3031 Min:   733 Max: 17509 Err:     0 (0.00%)
+=== kubsu.ru
+summary =    475 in 00:00:48 =    9.8/s Avg:   197 Min:   129 Max:  1046 Err:     0 (0.00%)
+summary =    775 in 00:01:18 =    9.9/s Avg:   197 Min:   128 Max:  1046 Err:     0 (0.00%)
+summary =   1000 in 00:01:41 =    9.9/s Avg:   199 Min:   128 Max:  2282 Err:     0 (0.00%)
+=== student-performance.k-lab.su
+summary =    425 in 00:01:05 =    6.5/s Avg:  3784 Min:   133 Max: 31552 Err:   425 (100.00%)
+summary =    467 in 00:01:36 =    4.9/s Avg:  4744 Min:   133 Max: 31552 Err:   467 (100.00%)
+summary =    522 in 00:02:06 =    4.2/s Avg:  7474 Min:   133 Max: 31693 Err:   522 (100.00%)
+summary =   1000 in 00:04:20 =    3.8/s Avg:  6581 Min:   130 Max: 31693 Err:  1000 (100.00%)
+=== zhuk.k-lab.su
+summary =    253 in 00:00:43 =    5.9/s Avg:  3254 Min:   820 Max:  6215 Err:   253 (100.00%)
+summary =    547 in 00:01:14 =    7.4/s Avg:  3233 Min:   820 Max:  7688 Err:   547 (100.00%)
+summary =    826 in 00:01:45 =    7.9/s Avg:  3448 Min:   820 Max:  8180 Err:   826 (100.00%)
+summary =    994 in 00:02:13 =    7.5/s Avg:  3472 Min:   820 Max:  8180 Err:   994 (100.00%)
+summary =   1000 in 00:02:16 =    7.4/s Avg:  3470 Min:   820 Max:  8180 Err:  1000 (100.00%)

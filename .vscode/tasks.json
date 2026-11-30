@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Тестирование: запустить лабу",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": ["${input:lab}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Тестирование: установить зависимости",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": ["setup"],
+      "problemMatcher": []
+    },
+    {
+      "label": "ЛР9: остановить Grafana и PostgreSQL",
+      "type": "process",
+      "command": "${workspaceFolder}/run.sh",
+      "args": ["lab9-stop"],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "lab",
+      "type": "pickString",
+      "description": "Какую лабораторную запустить",
+      "options": [
+        { "label": "ЛР1 — тренажёры CSS и XPath", "value": "lab1" },
+        { "label": "ЛР2 — сниппеты The Internet", "value": "lab2" },
+        { "label": "ЛР3 — сниппеты UI Testing Playground", "value": "lab3" },
+        { "label": "ЛР4 — тесты Playwright", "value": "lab4" },
+        { "label": "ЛР5 — редактор и калькулятор на рабочем столе", "value": "lab5" },
+        { "label": "ЛР6 — автотест Graph", "value": "lab6-graph" },
+        { "label": "ЛР6 — автотест PG Connect на временной базе", "value": "lab6-pg" },
+        { "label": "ЛР7 — JMeter и локальный сервер", "value": "lab7" },
+        { "label": "ЛР8 — сеть Петри", "value": "lab8" },
+        { "label": "ЛР9 — Grafana и PostgreSQL", "value": "lab9" },
+        { "label": "ЛР10 — тесты API", "value": "lab10" }
+      ]
+    }
+  ]
+}

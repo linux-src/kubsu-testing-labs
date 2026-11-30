@@ -1,0 +1,41 @@
+Run tests | ^[[36;1mcoverage run -m unittest -v tests.py^[[0m
+Run tests | shell: /usr/bin/bash -e {0}
+Run tests | env:
+Run tests |   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+Run tests |   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Run tests |   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+Run tests | ##[endgroup]
+Run tests | test_about (tests.AppTests.test_about) ... ok
+Run tests | test_hello (tests.AppTests.test_hello) ... ok
+Run tests | test_multiply (tests.AppTests.test_multiply) ... ok
+Run tests | test_notfound (tests.AppTests.test_notfound) ... ok
+Run tests | test_root_returns_html (tests.AppTests.test_root_returns_html) ... ok
+Run tests | test_sum (tests.AppTests.test_sum) ... ok
+Run tests | test_user_by_id (tests.AppTests.test_user_by_id) ... ok
+Run tests | test_user_by_id_not_a_number (tests.AppTests.test_user_by_id_not_a_number) ... ok
+Run tests | test_users_missing_param (tests.AppTests.test_users_missing_param) ... ok
+Run tests | test_users_query (tests.AppTests.test_users_query) ... ok
+Run tests | 
+Run tests | ----------------------------------------------------------------------
+Run tests | Ran 10 tests in 0.073s
+Run tests | 
+Run tests | OK
+Tests report | ^[[36;1mcoverage report -m^[[0m
+Tests report | shell: /usr/bin/bash -e {0}
+Tests report | env:
+Tests report |   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+Tests report |   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+Tests report |   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Tests report |   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Tests report |   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+Tests report |   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+Tests report | ##[endgroup]
+Tests report | Name       Stmts   Miss  Cover   Missing
+Tests report | ----------------------------------------
+Tests report | main.py       27      0   100%
+Tests report | tests.py      40      1    98%   59
+Tests report | ----------------------------------------
+Tests report | TOTAL         67      1    99%

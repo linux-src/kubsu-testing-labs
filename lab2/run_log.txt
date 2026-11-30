@@ -1,0 +1,42 @@
+OK   01_add_remove.js
+       Осталось кнопок Delete: 3
+OK   02_challenging_dom.js
+       Строка 7: Iuvaret6
+       Адрес после клика: http://the-internet.herokuapp.com/challenging_dom#delete
+OK   03_checkboxes.js
+       checkbox 1: true checkbox 2: false
+OK   04_dropdown.js
+       Выбрано: Option 1
+       Выбрано: Option 2
+OK   05_entry_ad.js
+       Модальное окно закрыто
+OK   06_login.js
+OK   07_dynamic_controls.js
+       [2] поле включено
+       [1] It's gone!
+       [2] поле выключено, в нём: Привет из автотеста
+       [1] It's back!
+       [1] флажок стоит: true
+       Оба сценария выполнены
+OK   08_horizontal_slider.js
+       Слайдер: 0
+       Слайдер: 0.5
+       Слайдер: 1
+       Слайдер: 1.5
+       Слайдер: 2
+       Слайдер: 2.5
+       Слайдер: 3
+       Слайдер: 3.5
+       Слайдер: 4
+       Слайдер: 4.5
+       Слайдер: 5
+OK   09_hovers.js
+OK   10_sortable_tables.js
+       table1 First Name Frank, Jason, John, Tim
+       table2 First Name Frank, Jason, John, Tim
+       table1 Due $50.00, $50.00, $51.00, $100.00
+       table2 Due $50.00, $50.00, $51.00, $100.00
+OK   11_large_dom.js
+       Ячейка до: 41.2
+       Список: Баландин Таблица: Баландин
+Итого: 11/11

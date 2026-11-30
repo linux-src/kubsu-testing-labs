@@ -1,0 +1,3 @@
+SERVICE    IMAGE                    STATUS          PORTS
+grafana    grafana/grafana:12.2.0   Up 22 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+postgres   postgres:16              Up 22 minutes   127.0.0.1:5432->5432/tcp

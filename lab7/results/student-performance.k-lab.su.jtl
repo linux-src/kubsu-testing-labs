@@ -1,0 +1,1001 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1793110525293,31168,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-1,text,false,,3147,0,32,32,https://student-performance.k-lab.su/,0,0,827
+1793110526179,30790,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-2,text,false,,3147,0,32,32,https://student-performance.k-lab.su/,0,0,448
+1793110527179,30601,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-3,text,false,,3147,0,33,33,https://student-performance.k-lab.su/,0,0,297
+1793110528173,30621,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-4,text,false,,3147,0,34,34,https://student-performance.k-lab.su/,0,0,340
+1793110529182,30628,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-5,text,false,,3147,0,35,35,https://student-performance.k-lab.su/,0,0,292
+1793110530185,30598,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-6,text,false,,3147,0,36,36,https://student-performance.k-lab.su/,0,0,292
+1793110531180,30686,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-7,text,false,,3147,0,37,37,https://student-performance.k-lab.su/,0,0,323
+1793110532171,30628,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-8,text,false,,3147,0,38,38,https://student-performance.k-lab.su/,0,0,322
+1793110533169,30698,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-9,text,false,,3147,0,39,39,https://student-performance.k-lab.su/,0,0,336
+1793110534180,30605,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-10,text,false,,3147,0,40,40,https://student-performance.k-lab.su/,0,0,296
+1793110535179,30652,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-11,text,false,,3147,0,41,41,https://student-performance.k-lab.su/,0,0,316
+1793110536169,30739,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-12,text,false,,3147,0,42,42,https://student-performance.k-lab.su/,0,0,308
+1793110537174,30753,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-13,text,false,,3147,0,43,43,https://student-performance.k-lab.su/,0,0,352
+1793110538172,30620,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-14,text,false,,3147,0,44,44,https://student-performance.k-lab.su/,0,0,283
+1793110539173,30652,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-15,text,false,,3147,0,45,45,https://student-performance.k-lab.su/,0,0,300
+1793110540167,30590,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-16,text,false,,3147,0,46,46,https://student-performance.k-lab.su/,0,0,292
+1793110541171,30655,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-17,text,false,,3147,0,47,47,https://student-performance.k-lab.su/,0,0,329
+1793110542170,30697,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-18,text,false,,3147,0,48,48,https://student-performance.k-lab.su/,0,0,358
+1793110543202,30745,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-19,text,false,,3147,0,49,49,https://student-performance.k-lab.su/,0,0,358
+1793110544158,30635,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-20,text,false,,3147,0,50,50,https://student-performance.k-lab.su/,0,0,329
+1793110545169,30660,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-21,text,false,,3147,0,51,51,https://student-performance.k-lab.su/,0,0,343
+1793110546165,30669,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-22,text,false,,3147,0,52,52,https://student-performance.k-lab.su/,0,0,334
+1793110547170,30613,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-23,text,false,,3147,0,53,53,https://student-performance.k-lab.su/,0,0,286
+1793110548163,30586,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-24,text,false,,3147,0,54,54,https://student-performance.k-lab.su/,0,0,290
+1793110549158,30613,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-25,text,false,,3147,0,55,55,https://student-performance.k-lab.su/,0,0,294
+1793110550160,30584,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-26,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,284
+1793110551156,31552,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-27,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,308
+1793110552164,30646,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-28,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,307
+1793110553170,30625,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-29,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,278
+1793110554166,30687,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-30,text,false,,3147,0,60,60,https://student-performance.k-lab.su/,0,0,342
+1793110577786,7609,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,61,61,https://student-performance.k-lab.su/,7605,0,290
+1793110585395,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,61,61,https://student-performance.k-lab.su/,180,0,0
+1793110573949,11627,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,61,61,https://student-performance.k-lab.su/,11627,0,305
+1793110585147,492,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,61,61,https://student-performance.k-lab.su/,492,0,321
+1793110565833,19870,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,61,61,https://student-performance.k-lab.su/,19870,0,275
+1793110583139,2574,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,61,61,https://student-performance.k-lab.su/,2574,0,314
+1793110584145,1569,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,61,61,https://student-performance.k-lab.su/,1568,0,364
+1793110585577,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,61,61,https://student-performance.k-lab.su/,169,0,0
+1793110585577,191,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,61,61,https://student-performance.k-lab.su/,191,0,0
+1793110582140,3629,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,61,61,https://student-performance.k-lab.su/,3629,0,377
+1793110585639,145,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,61,61,https://student-performance.k-lab.su/,145,0,0
+1793110578143,7700,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,61,61,https://student-performance.k-lab.su/,7700,0,352
+1793110581147,4696,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,61,61,https://student-performance.k-lab.su/,4696,0,381
+1793110555154,30688,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-31,text,false,,3147,0,61,61,https://student-performance.k-lab.su/,0,0,377
+1793110574149,11694,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,61,61,https://student-performance.k-lab.su/,11694,0,328
+1793110580153,5690,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,61,61,https://student-performance.k-lab.su/,5690,0,424
+1793110585703,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,61,61,https://student-performance.k-lab.su/,155,0,0
+1793110585714,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,61,61,https://student-performance.k-lab.su/,184,0,0
+1793110585748,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,61,61,https://student-performance.k-lab.su/,150,0,0
+1793110585714,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,61,61,https://student-performance.k-lab.su/,185,0,0
+1793110585769,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,61,61,https://student-performance.k-lab.su/,149,0,0
+1793110585769,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,61,61,https://student-performance.k-lab.su/,180,0,0
+1793110585785,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,61,61,https://student-performance.k-lab.su/,187,0,0
+1793110585843,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,61,61,https://student-performance.k-lab.su/,185,0,0
+1793110585843,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,61,61,https://student-performance.k-lab.su/,185,0,0
+1793110585843,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,61,61,https://student-performance.k-lab.su/,185,0,0
+1793110585846,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,61,61,https://student-performance.k-lab.su/,182,0,0
+1793110585859,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,61,61,https://student-performance.k-lab.su/,187,0,0
+1793110585900,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,61,61,https://student-performance.k-lab.su/,174,0,0
+1793110585900,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,61,61,https://student-performance.k-lab.su/,174,0,0
+1793110585900,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,61,61,https://student-performance.k-lab.su/,174,0,0
+1793110585920,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,61,61,https://student-performance.k-lab.su/,182,0,0
+1793110585950,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,61,61,https://student-performance.k-lab.su/,170,0,0
+1793110585973,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,62,62,https://student-performance.k-lab.su/,174,0,0
+1793110586029,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,62,62,https://student-performance.k-lab.su/,165,0,0
+1793110586029,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,62,62,https://student-performance.k-lab.su/,165,0,0
+1793110586029,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,62,62,https://student-performance.k-lab.su/,165,0,0
+1793110586029,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,62,62,https://student-performance.k-lab.su/,165,0,0
+1793110586047,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110566159,20064,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,62,62,https://student-performance.k-lab.su/,20064,0,381
+1793110586075,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586075,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586075,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586103,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,62,62,https://student-performance.k-lab.su/,166,0,0
+1793110583796,2501,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,62,62,https://student-performance.k-lab.su/,2501,0,288
+1793110586120,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,62,62,https://student-performance.k-lab.su/,176,0,0
+1793110582710,3588,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,62,62,https://student-performance.k-lab.su/,3587,0,289
+1793110586148,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,62,62,https://student-performance.k-lab.su/,178,0,0
+1793110580748,5596,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,62,62,https://student-performance.k-lab.su/,5596,0,314
+1793110582811,3533,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,62,62,https://student-performance.k-lab.su/,3533,0,304
+1793110585843,500,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,62,62,https://student-performance.k-lab.su/,500,0,334
+1793110586195,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586195,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586195,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586195,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,62,62,https://student-performance.k-lab.su/,175,0,0
+1793110586251,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,62,62,https://student-performance.k-lab.su/,149,0,0
+1793110586223,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,62,62,https://student-performance.k-lab.su/,177,0,0
+1793110586223,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,62,62,https://student-performance.k-lab.su/,177,0,0
+1793110584855,1563,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,62,62,https://student-performance.k-lab.su/,1563,0,316
+1793110574796,11622,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,62,62,https://student-performance.k-lab.su/,11622,0,285
+1793110586251,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,62,62,https://student-performance.k-lab.su/,166,0,0
+1793110586251,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,62,62,https://student-performance.k-lab.su/,166,0,0
+1793110578751,7667,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,62,62,https://student-performance.k-lab.su/,7667,0,316
+1793110586270,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,62,62,https://student-performance.k-lab.su/,184,0,0
+1793110586298,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,62,62,https://student-performance.k-lab.su/,176,0,0
+1793110586298,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,62,62,https://student-performance.k-lab.su/,176,0,0
+1793110586298,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,62,62,https://student-performance.k-lab.su/,176,0,0
+1793110586327,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,62,62,https://student-performance.k-lab.su/,164,0,0
+1793110586344,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,62,62,https://student-performance.k-lab.su/,184,0,0
+1793110586344,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,62,62,https://student-performance.k-lab.su/,184,0,0
+1793110586344,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,62,62,https://student-performance.k-lab.su/,184,0,0
+1793110586401,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,62,62,https://student-performance.k-lab.su/,148,0,0
+1793110586401,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,62,62,https://student-performance.k-lab.su/,148,0,0
+1793110586371,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,62,62,https://student-performance.k-lab.su/,178,0,0
+1793110586371,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,62,62,https://student-performance.k-lab.su/,178,0,0
+1793110586371,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,62,62,https://student-performance.k-lab.su/,178,0,0
+1793110586371,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,62,62,https://student-performance.k-lab.su/,178,0,0
+1793110586401,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,62,62,https://student-performance.k-lab.su/,171,0,0
+1793110586418,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,62,62,https://student-performance.k-lab.su/,185,0,0
+1793110586418,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,62,62,https://student-performance.k-lab.su/,185,0,0
+1793110586418,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,62,62,https://student-performance.k-lab.su/,185,0,0
+1793110586418,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,62,62,https://student-performance.k-lab.su/,185,0,0
+1793110586418,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,62,62,https://student-performance.k-lab.su/,185,0,0
+1793110586455,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,62,62,https://student-performance.k-lab.su/,168,0,0
+1793110586475,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,62,62,https://student-performance.k-lab.su/,170,0,0
+1793110586475,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,62,62,https://student-performance.k-lab.su/,170,0,0
+1793110586137,508,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,62,62,https://student-performance.k-lab.su/,508,0,352
+1793110586475,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,62,62,https://student-performance.k-lab.su/,170,0,0
+1793110586492,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,62,62,https://student-performance.k-lab.su/,185,0,0
+1793110586529,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586529,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586529,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586550,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586550,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586550,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586550,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586550,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586550,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,62,62,https://student-performance.k-lab.su/,169,0,0
+1793110586605,154,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,62,62,https://student-performance.k-lab.su/,154,0,0
+1793110586573,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,62,62,https://student-performance.k-lab.su/,186,0,0
+1793110566909,19851,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,62,62,https://student-performance.k-lab.su/,19851,0,333
+1793110586604,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,62,62,https://student-performance.k-lab.su/,170,0,0
+1793110586604,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,62,62,https://student-performance.k-lab.su/,170,0,0
+1793110586606,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,62,62,https://student-performance.k-lab.su/,168,0,0
+1793110586604,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,62,62,https://student-performance.k-lab.su/,170,0,0
+1793110586623,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,62,62,https://student-performance.k-lab.su/,172,0,0
+1793110586646,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,62,62,https://student-performance.k-lab.su/,187,0,0
+1793110586646,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,62,62,https://student-performance.k-lab.su/,186,0,0
+1793110586646,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-23,text,false,,308,133,62,62,https://student-performance.k-lab.su/,187,0,0
+1793110586646,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,62,62,https://student-performance.k-lab.su/,186,0,0
+1793110586678,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,61,61,https://student-performance.k-lab.su/,170,0,0
+1793110586699,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,61,61,https://student-performance.k-lab.su/,170,0,0
+1793110586699,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,61,61,https://student-performance.k-lab.su/,170,0,0
+1793110586699,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,61,61,https://student-performance.k-lab.su/,170,0,0
+1793110575148,11722,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,61,61,https://student-performance.k-lab.su/,11722,0,340
+1793110586720,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,61,61,https://student-performance.k-lab.su/,188,0,0
+1793110586720,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,61,61,https://student-performance.k-lab.su/,188,0,0
+1793110586761,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,61,61,https://student-performance.k-lab.su/,147,0,0
+1793110586720,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,61,61,https://student-performance.k-lab.su/,188,0,0
+1793110586720,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,61,61,https://student-performance.k-lab.su/,188,0,0
+1793110586720,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,61,61,https://student-performance.k-lab.su/,188,0,0
+1793110586720,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-19,text,false,,308,133,61,61,https://student-performance.k-lab.su/,188,0,0
+1793110586761,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,60,60,https://student-performance.k-lab.su/,162,0,0
+1793110586761,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,60,60,https://student-performance.k-lab.su/,162,0,0
+1793110579146,7778,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,60,60,https://student-performance.k-lab.su/,7778,0,408
+1793110586775,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,60,60,https://student-performance.k-lab.su/,168,0,0
+1793110586775,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,60,60,https://student-performance.k-lab.su/,168,0,0
+1793110586775,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,60,60,https://student-performance.k-lab.su/,168,0,0
+1793110586775,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,60,60,https://student-performance.k-lab.su/,168,0,0
+1793110586833,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,60,60,https://student-performance.k-lab.su/,149,0,0
+1793110586797,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,60,60,https://student-performance.k-lab.su/,185,0,0
+1793110586833,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,60,60,https://student-performance.k-lab.su/,149,0,0
+1793110586833,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,60,60,https://student-performance.k-lab.su/,165,0,0
+1793110586849,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,60,60,https://student-performance.k-lab.su/,169,0,0
+1793110586870,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,60,60,https://student-performance.k-lab.su/,186,0,0
+1793110586870,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,60,60,https://student-performance.k-lab.su/,186,0,0
+1793110586909,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,60,60,https://student-performance.k-lab.su/,147,0,0
+1793110586870,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,60,60,https://student-performance.k-lab.su/,186,0,0
+1793110556157,30900,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-32,text,false,,3147,0,60,60,https://student-performance.k-lab.su/,0,0,505
+1793110586909,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-11,text,false,,308,133,60,60,https://student-performance.k-lab.su/,147,0,0
+1793110586910,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,60,60,https://student-performance.k-lab.su/,147,0,0
+1793110586870,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,60,60,https://student-performance.k-lab.su/,186,0,0
+1793110586909,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,60,60,https://student-performance.k-lab.su/,147,0,0
+1793110586909,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,59,59,https://student-performance.k-lab.su/,162,0,0
+1793110586909,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,59,59,https://student-performance.k-lab.su/,162,0,0
+1793110586923,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,59,59,https://student-performance.k-lab.su/,169,0,0
+1793110586923,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,59,59,https://student-performance.k-lab.su/,169,0,0
+1793110586923,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,59,59,https://student-performance.k-lab.su/,169,0,0
+1793110586944,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110586944,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110586983,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,59,59,https://student-performance.k-lab.su/,148,0,0
+1793110586944,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110586944,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110556466,30666,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-1,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,360
+1793110586983,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,59,59,https://student-performance.k-lab.su/,152,0,0
+1793110586983,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,60,60,https://student-performance.k-lab.su/,164,0,0
+1793110586999,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,60,60,https://student-performance.k-lab.su/,169,0,0
+1793110587058,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,60,60,https://student-performance.k-lab.su/,148,0,0
+1793110587019,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-61,text,false,,308,133,60,60,https://student-performance.k-lab.su/,187,0,0
+1793110587058,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,60,60,https://student-performance.k-lab.su/,148,0,0
+1793110587057,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,60,60,https://student-performance.k-lab.su/,149,0,0
+1793110587058,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,60,60,https://student-performance.k-lab.su/,148,0,0
+1793110587057,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,60,60,https://student-performance.k-lab.su/,149,0,0
+1793110587057,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,59,59,https://student-performance.k-lab.su/,165,0,0
+1793110587057,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,59,59,https://student-performance.k-lab.su/,165,0,0
+1793110567159,20086,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,59,59,https://student-performance.k-lab.su/,20086,0,337
+1793110587072,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,59,59,https://student-performance.k-lab.su/,172,0,0
+1793110587072,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,59,59,https://student-performance.k-lab.su/,172,0,0
+1793110587133,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,59,59,https://student-performance.k-lab.su/,147,0,0
+1793110587093,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110587093,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110587093,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,59,59,https://student-performance.k-lab.su/,187,0,0
+1793110587136,144,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,59,59,https://student-performance.k-lab.su/,144,0,0
+1793110587133,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,59,59,https://student-performance.k-lab.su/,163,0,0
+1793110587133,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,59,59,https://student-performance.k-lab.su/,163,0,0
+1793110587135,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-59,text,false,,308,133,59,59,https://student-performance.k-lab.su/,161,0,0
+1793110587133,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-60,text,false,,308,133,59,59,https://student-performance.k-lab.su/,163,0,0
+1793110587148,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-58,text,false,,308,133,57,57,https://student-performance.k-lab.su/,171,0,0
+1793110587168,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,56,56,https://student-performance.k-lab.su/,188,0,0
+1793110587206,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,56,56,https://student-performance.k-lab.su/,150,0,0
+1793110587206,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-57,text,false,,308,133,56,56,https://student-performance.k-lab.su/,165,0,0
+1793110587206,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-54,text,false,,308,133,56,56,https://student-performance.k-lab.su/,165,0,0
+1793110579774,7598,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,56,56,https://student-performance.k-lab.su/,7598,0,294
+1793110587206,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,56,56,https://student-performance.k-lab.su/,165,0,0
+1793110587206,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,56,56,https://student-performance.k-lab.su/,165,0,0
+1793110587222,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,54,54,https://student-performance.k-lab.su/,171,0,0
+1793110587222,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,54,54,https://student-performance.k-lab.su/,171,0,0
+1793110587245,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-50,text,false,,308,133,54,54,https://student-performance.k-lab.su/,186,0,0
+1793110587281,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,54,54,https://student-performance.k-lab.su/,150,0,0
+1793110587245,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-56,text,false,,308,133,54,54,https://student-performance.k-lab.su/,186,0,0
+1793110587281,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,54,54,https://student-performance.k-lab.su/,150,0,0
+1793110587245,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,54,54,https://student-performance.k-lab.su/,186,0,0
+1793110587281,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,52,52,https://student-performance.k-lab.su/,164,0,0
+1793110587281,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,52,52,https://student-performance.k-lab.su/,164,0,0
+1793110587281,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,52,52,https://student-performance.k-lab.su/,164,0,0
+1793110587298,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,52,52,https://student-performance.k-lab.su/,169,0,0
+1793110587299,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,52,52,https://student-performance.k-lab.su/,168,0,0
+1793110587357,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,52,52,https://student-performance.k-lab.su/,147,0,0
+1793110587357,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,52,52,https://student-performance.k-lab.su/,161,0,0
+1793110587373,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,52,52,https://student-performance.k-lab.su/,167,0,0
+1793110587373,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,52,52,https://student-performance.k-lab.su/,167,0,0
+1793110575832,11748,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,52,52,https://student-performance.k-lab.su/,11748,0,326
+1793110587431,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,52,52,https://student-performance.k-lab.su/,148,0,0
+1793110587431,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,52,52,https://student-performance.k-lab.su/,148,0,0
+1793110587394,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,52,52,https://student-performance.k-lab.su/,185,0,0
+1793110587394,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,52,52,https://student-performance.k-lab.su/,185,0,0
+1793110587373,206,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,52,52,https://student-performance.k-lab.su/,206,0,0
+1793110587431,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-29,text,false,,308,133,52,52,https://student-performance.k-lab.su/,148,0,0
+1793110556971,30622,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-2,text,false,,3147,0,51,51,https://student-performance.k-lab.su/,0,0,295
+1793110587445,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,51,51,https://student-performance.k-lab.su/,173,0,0
+1793110587445,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,51,51,https://student-performance.k-lab.su/,173,0,0
+1793110587445,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,51,51,https://student-performance.k-lab.su/,173,0,0
+1793110587505,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-24,text,false,,308,133,51,51,https://student-performance.k-lab.su/,149,0,0
+1793110587468,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,51,51,https://student-performance.k-lab.su/,186,0,0
+1793110587468,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,51,51,https://student-performance.k-lab.su/,186,0,0
+1793110587519,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-27,text,false,,308,133,50,50,https://student-performance.k-lab.su/,159,0,0
+1793110587541,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-31,text,false,,308,133,49,49,https://student-performance.k-lab.su/,170,0,0
+1793110587579,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,48,48,https://student-performance.k-lab.su/,150,0,0
+1793110587579,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-28,text,false,,308,133,48,48,https://student-performance.k-lab.su/,150,0,0
+1793110587541,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-26,text,false,,308,133,48,48,https://student-performance.k-lab.su/,188,0,0
+1793110587579,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,48,48,https://student-performance.k-lab.su/,150,0,0
+1793110587579,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,46,46,https://student-performance.k-lab.su/,173,0,0
+1793110587580,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,46,46,https://student-performance.k-lab.su/,172,0,0
+1793110567929,19824,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,46,46,https://student-performance.k-lab.su/,19824,0,284
+1793110587579,206,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,46,46,https://student-performance.k-lab.su/,206,0,0
+1793110587619,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,46,46,https://student-performance.k-lab.su/,185,0,0
+1793110587619,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,46,46,https://student-performance.k-lab.su/,185,0,0
+1793110587619,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-42,text,false,,308,133,46,46,https://student-performance.k-lab.su/,185,0,0
+1793110587654,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-30,text,false,,308,133,45,45,https://student-performance.k-lab.su/,172,0,0
+1793110576146,11681,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,45,45,https://student-performance.k-lab.su/,11681,0,320
+1793110587133,693,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,45,45,https://student-performance.k-lab.su/,693,0,522
+1793110587146,681,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,45,45,https://student-performance.k-lab.su/,681,0,514
+1793110587654,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-20,text,false,,308,133,45,45,https://student-performance.k-lab.su/,172,0,0
+1793110587057,769,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,45,45,https://student-performance.k-lab.su/,769,0,598
+1793110587729,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,43,43,https://student-performance.k-lab.su/,172,0,0
+1793110587729,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,43,43,https://student-performance.k-lab.su/,172,0,0
+1793110557154,30747,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-33,text,false,,3147,0,43,43,https://student-performance.k-lab.su/,0,0,368
+1793110587752,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,43,43,https://student-performance.k-lab.su/,183,0,0
+1793110587752,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,43,43,https://student-performance.k-lab.su/,183,0,0
+1793110587752,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,43,43,https://student-performance.k-lab.su/,183,0,0
+1793110587804,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,43,43,https://student-performance.k-lab.su/,159,0,0
+1793110587804,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,43,43,https://student-performance.k-lab.su/,170,0,0
+1793110587785,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,43,43,https://student-performance.k-lab.su/,189,0,0
+1793110587827,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,43,43,https://student-performance.k-lab.su/,182,0,0
+1793110587827,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,43,43,https://student-performance.k-lab.su/,182,0,0
+1793110587828,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,43,43,https://student-performance.k-lab.su/,181,0,0
+1793110587827,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,43,43,https://student-performance.k-lab.su/,182,0,0
+1793110587901,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-62,text,false,,308,133,43,43,https://student-performance.k-lab.su/,165,0,0
+1793110587901,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,42,42,https://student-performance.k-lab.su/,183,0,0
+1793110587936,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110587593,533,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,42,42,https://student-performance.k-lab.su/,533,0,345
+1793110587964,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-12,text,false,,308,133,42,42,https://student-performance.k-lab.su/,162,0,0
+1793110587936,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110587936,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110587974,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,42,42,https://student-performance.k-lab.su/,176,0,0
+1793110587974,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,42,42,https://student-performance.k-lab.su/,189,0,0
+1793110588009,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110588009,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110588009,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110588009,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,42,42,https://student-performance.k-lab.su/,190,0,0
+1793110588084,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,42,42,https://student-performance.k-lab.su/,172,0,0
+1793110568153,20121,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,42,42,https://student-performance.k-lab.su/,20121,0,331
+1793110588127,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,42,42,https://student-performance.k-lab.su/,161,0,0
+1793110588127,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,42,42,https://student-performance.k-lab.su/,161,0,0
+1793110588127,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,42,42,https://student-performance.k-lab.su/,161,0,0
+1793110588127,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,42,42,https://student-performance.k-lab.su/,170,0,0
+1793110588150,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,42,42,https://student-performance.k-lab.su/,182,0,0
+1793110588200,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,42,42,https://student-performance.k-lab.su/,147,0,0
+1793110588200,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,42,42,https://student-performance.k-lab.su/,163,0,0
+1793110588200,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,42,42,https://student-performance.k-lab.su/,163,0,0
+1793110588200,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,42,42,https://student-performance.k-lab.su/,163,0,0
+1793110588164,199,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,42,42,https://student-performance.k-lab.su/,199,0,0
+1793110588257,133,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,42,42,https://student-performance.k-lab.su/,133,0,0
+1793110557782,30625,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-3,text,false,,3147,0,42,42,https://student-performance.k-lab.su/,0,0,268
+1793110587902,519,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,42,42,https://student-performance.k-lab.su/,519,0,373
+1793110588289,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-51,text,false,,308,133,42,42,https://student-performance.k-lab.su/,151,0,0
+1793110588274,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,42,42,https://student-performance.k-lab.su/,166,0,0
+1793110588289,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,42,42,https://student-performance.k-lab.su/,151,0,0
+1793110588289,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,41,41,https://student-performance.k-lab.su/,151,0,0
+1793110588298,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,41,41,https://student-performance.k-lab.su/,174,0,0
+1793110588332,154,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-55,text,false,,308,133,41,41,https://student-performance.k-lab.su/,154,0,0
+1793110588347,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,40,40,https://student-performance.k-lab.su/,150,0,0
+1793110576836,11680,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,40,40,https://student-performance.k-lab.su/,11680,0,307
+1793110588364,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,40,40,https://student-performance.k-lab.su/,184,0,0
+1793110588364,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,40,40,https://student-performance.k-lab.su/,184,0,0
+1793110588364,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,40,40,https://student-performance.k-lab.su/,184,0,0
+1793110588364,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,40,40,https://student-performance.k-lab.su/,184,0,0
+1793110588390,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,40,40,https://student-performance.k-lab.su/,158,0,0
+1793110588422,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,40,40,https://student-performance.k-lab.su/,150,0,0
+1793110588441,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,40,40,https://student-performance.k-lab.su/,182,0,0
+1793110588441,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,40,40,https://student-performance.k-lab.su/,182,0,0
+1793110588442,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,40,40,https://student-performance.k-lab.su/,181,0,0
+1793110588144,479,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,40,40,https://student-performance.k-lab.su/,479,0,305
+1793110588473,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,40,40,https://student-performance.k-lab.su/,162,0,0
+1793110588497,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,40,40,https://student-performance.k-lab.su/,151,0,0
+1793110588549,154,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-43,text,false,,308,133,40,40,https://student-performance.k-lab.su/,154,0,0
+1793110588515,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,40,40,https://student-performance.k-lab.su/,188,0,0
+1793110588549,154,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,40,40,https://student-performance.k-lab.su/,154,0,0
+1793110588549,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,39,39,https://student-performance.k-lab.su/,161,0,0
+1793110588549,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,39,39,https://student-performance.k-lab.su/,161,0,0
+1793110588549,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,39,39,https://student-performance.k-lab.su/,174,0,0
+1793110588573,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,39,39,https://student-performance.k-lab.su/,182,0,0
+1793110588623,156,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,39,39,https://student-performance.k-lab.su/,156,0,0
+1793110588623,156,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,39,39,https://student-performance.k-lab.su/,156,0,0
+1793110568793,19987,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,39,39,https://student-performance.k-lab.su/,19987,0,274
+1793110588624,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,39,39,https://student-performance.k-lab.su/,155,0,0
+1793110588623,156,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,39,39,https://student-performance.k-lab.su/,156,0,0
+1793110588636,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,39,39,https://student-performance.k-lab.su/,150,0,0
+1793110588648,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,39,39,https://student-performance.k-lab.su/,165,0,0
+1793110588703,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,39,39,https://student-performance.k-lab.su/,150,0,0
+1793110588703,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,39,39,https://student-performance.k-lab.su/,150,0,0
+1793110588407,454,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,39,39,https://student-performance.k-lab.su/,454,0,304
+1793110558155,30706,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-34,text,false,,3147,0,39,39,https://student-performance.k-lab.su/,0,0,367
+1793110588710,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,39,39,https://student-performance.k-lab.su/,177,0,0
+1793110588710,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,39,39,https://student-performance.k-lab.su/,177,0,0
+1793110588756,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,39,39,https://student-performance.k-lab.su/,159,0,0
+1793110577145,11771,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,39,39,https://student-performance.k-lab.su/,11771,0,348
+1793110588724,191,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-25,text,false,,308,133,39,39,https://student-performance.k-lab.su/,191,0,0
+1793110588779,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,38,38,https://student-performance.k-lab.su/,149,0,0
+1793110588779,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,38,38,https://student-performance.k-lab.su/,148,0,0
+1793110588779,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,38,38,https://student-performance.k-lab.su/,148,0,0
+1793110588779,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,38,38,https://student-performance.k-lab.su/,148,0,0
+1793110588779,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,38,38,https://student-performance.k-lab.su/,149,0,0
+1793110588787,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-21,text,false,,308,133,38,38,https://student-performance.k-lab.su/,165,0,0
+1793110588813,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,37,37,https://student-performance.k-lab.su/,176,0,0
+1793110588854,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,37,37,https://student-performance.k-lab.su/,147,0,0
+1793110588854,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,37,37,https://student-performance.k-lab.su/,147,0,0
+1793110588861,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,37,37,https://student-performance.k-lab.su/,165,0,0
+1793110588887,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,37,37,https://student-performance.k-lab.su/,170,0,0
+1793110588887,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-1,text,false,,308,133,37,37,https://student-performance.k-lab.su/,177,0,0
+1793110588916,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,37,37,https://student-performance.k-lab.su/,148,0,0
+1793110588916,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,37,37,https://student-performance.k-lab.su/,148,0,0
+1793110588929,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-13,text,false,,308,133,36,36,https://student-performance.k-lab.su/,171,0,0
+1793110588929,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,36,36,https://student-performance.k-lab.su/,171,0,0
+1793110588928,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,36,36,https://student-performance.k-lab.su/,172,0,0
+1793110588929,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,36,36,https://student-performance.k-lab.su/,171,0,0
+1793110588928,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,36,36,https://student-performance.k-lab.su/,172,0,0
+1793110588990,142,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,35,35,https://student-performance.k-lab.su/,142,0,0
+1793110589001,138,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,35,35,https://student-performance.k-lab.su/,138,0,0
+1793110589001,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,36,36,https://student-performance.k-lab.su/,158,0,0
+1793110589027,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,36,36,https://student-performance.k-lab.su/,180,0,0
+1793110589058,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-32,text,false,,308,133,36,36,https://student-performance.k-lab.su/,149,0,0
+1793110589065,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,35,35,https://student-performance.k-lab.su/,148,0,0
+1793110589065,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,35,35,https://student-performance.k-lab.su/,148,0,0
+1793110589100,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,35,35,https://student-performance.k-lab.su/,162,0,0
+1793110589132,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-52,text,false,,308,133,35,35,https://student-performance.k-lab.su/,149,0,0
+1793110589100,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-2,text,false,,308,133,35,35,https://student-performance.k-lab.su/,181,0,0
+1793110589100,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,35,35,https://student-performance.k-lab.su/,181,0,0
+1793110589100,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,35,35,https://student-performance.k-lab.su/,181,0,0
+1793110569158,20130,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,33,33,https://student-performance.k-lab.su/,20130,0,324
+1793110589140,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,33,33,https://student-performance.k-lab.su/,167,0,0
+1793110589160,179,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-63,text,false,,308,133,33,33,https://student-performance.k-lab.su/,179,0,0
+1793110588861,494,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,32,32,https://student-performance.k-lab.su/,494,0,348
+1793110589208,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,32,32,https://student-performance.k-lab.su/,147,0,0
+1793110589214,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,32,32,https://student-performance.k-lab.su/,150,0,0
+1793110589214,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,32,32,https://student-performance.k-lab.su/,167,0,0
+1793110589263,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,32,32,https://student-performance.k-lab.su/,151,0,0
+1793110589282,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589282,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589287,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,32,32,https://student-performance.k-lab.su/,155,0,0
+1793110589307,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,32,32,https://student-performance.k-lab.su/,165,0,0
+1793110589356,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,32,32,https://student-performance.k-lab.su/,149,0,0
+1793110589356,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,32,32,https://student-performance.k-lab.su/,149,0,0
+1793110558796,30709,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-4,text,false,,3147,0,32,32,https://student-performance.k-lab.su/,0,0,307
+1793110589364,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,32,32,https://student-performance.k-lab.su/,152,0,0
+1793110589382,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,32,32,https://student-performance.k-lab.su/,166,0,0
+1793110589415,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589431,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589431,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589443,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,32,32,https://student-performance.k-lab.su/,165,0,0
+1793110589473,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,32,32,https://student-performance.k-lab.su/,149,0,0
+1793110589505,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589505,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,32,32,https://student-performance.k-lab.su/,148,0,0
+1793110589143,510,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,32,32,https://student-performance.k-lab.su/,510,0,351
+1793110589516,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-33,text,false,,308,133,32,32,https://student-performance.k-lab.su/,165,0,0
+1793110589549,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,31,31,https://student-performance.k-lab.su/,147,0,0
+1793110589563,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,31,31,https://student-performance.k-lab.su/,158,0,0
+1793110589579,160,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-44,text,false,,308,133,31,31,https://student-performance.k-lab.su/,160,0,0
+1793110589579,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,30,30,https://student-performance.k-lab.su/,176,0,0
+1793110589609,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,30,30,https://student-performance.k-lab.su/,163,0,0
+1793110589623,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-22,text,false,,308,133,30,30,https://student-performance.k-lab.su/,173,0,0
+1793110589653,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,29,29,https://student-performance.k-lab.su/,161,0,0
+1793110589653,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,29,29,https://student-performance.k-lab.su/,161,0,0
+1793110569827,19988,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,29,29,https://student-performance.k-lab.su/,19988,0,284
+1793110589653,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,29,29,https://student-performance.k-lab.su/,175,0,0
+1793110589696,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,29,29,https://student-performance.k-lab.su/,174,0,0
+1793110589721,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,29,29,https://student-performance.k-lab.su/,149,0,0
+1793110559161,30727,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-35,text,false,,3147,0,29,29,https://student-performance.k-lab.su/,0,0,361
+1793110589756,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,29,29,https://student-performance.k-lab.su/,150,0,0
+1793110589773,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,29,29,https://student-performance.k-lab.su/,159,0,0
+1793110589814,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-3,text,false,,308,133,29,29,https://student-performance.k-lab.su/,147,0,0
+1793110589814,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,29,29,https://student-performance.k-lab.su/,147,0,0
+1793110589814,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,29,29,https://student-performance.k-lab.su/,147,0,0
+1793110589829,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,28,28,https://student-performance.k-lab.su/,159,0,0
+1793110589871,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-64,text,false,,308,133,28,28,https://student-performance.k-lab.su/,150,0,0
+1793110589505,517,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-4,text,false,,308,133,28,28,https://student-performance.k-lab.su/,517,0,343
+1793110589871,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,27,27,https://student-performance.k-lab.su/,164,0,0
+1793110589907,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-14,text,false,,308,133,27,27,https://student-performance.k-lab.su/,176,0,0
+1793110589932,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,27,27,https://student-performance.k-lab.su/,151,0,0
+1793110589961,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,26,26,https://student-performance.k-lab.su/,158,0,0
+1793110589961,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,27,27,https://student-performance.k-lab.su/,175,0,0
+1793110589988,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,27,27,https://student-performance.k-lab.su/,170,0,0
+1793110590022,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-4,text,false,,308,133,27,27,https://student-performance.k-lab.su/,171,0,0
+1793110590035,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,27,27,https://student-performance.k-lab.su/,175,0,0
+1793110590084,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,27,27,https://student-performance.k-lab.su/,183,0,0
+1793110590120,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,27,27,https://student-performance.k-lab.su/,164,0,0
+1793110590137,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,27,27,https://student-performance.k-lab.su/,172,0,0
+1793110590158,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,27,27,https://student-performance.k-lab.su/,183,0,0
+1793110570148,20194,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,27,27,https://student-performance.k-lab.su/,20194,0,338
+1793110590193,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-4,text,false,,308,133,27,27,https://student-performance.k-lab.su/,166,0,0
+1793110590210,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-53,text,false,,308,133,27,27,https://student-performance.k-lab.su/,175,0,0
+1793110589888,530,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,26,26,https://student-performance.k-lab.su/,530,0,346
+1793110590267,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-45,text,false,,308,133,26,26,https://student-performance.k-lab.su/,166,0,0
+1793110559812,30622,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-5,text,false,,3147,0,26,26,https://student-performance.k-lab.su/,0,0,324
+1793110590285,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-34,text,false,,308,133,26,26,https://student-performance.k-lab.su/,175,0,0
+1793110590310,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,26,26,https://student-performance.k-lab.su/,183,0,0
+1793110590343,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,26,26,https://student-performance.k-lab.su/,165,0,0
+1793110590343,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,26,26,https://student-performance.k-lab.su/,165,0,0
+1793110590360,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-4,text,false,,308,133,26,26,https://student-performance.k-lab.su/,174,0,0
+1793110560155,30637,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-36,text,false,,3147,0,26,26,https://student-performance.k-lab.su/,0,0,302
+1793110560786,30662,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-6,text,false,,3147,0,27,27,https://student-performance.k-lab.su/,0,0,299
+1793110561155,30735,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-37,text,false,,3147,0,27,27,https://student-performance.k-lab.su/,0,0,398
+1793110561867,30630,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-7,text,false,,3147,0,28,28,https://student-performance.k-lab.su/,0,0,302
+1793110562160,30634,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-38,text,false,,3147,0,28,28,https://student-performance.k-lab.su/,0,0,297
+1793110562801,30768,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-8,text,false,,3147,0,29,29,https://student-performance.k-lab.su/,0,0,282
+1793110563151,31022,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-39,text,false,,3147,0,30,30,https://student-performance.k-lab.su/,0,0,372
+1793110563868,30677,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-9,text,false,,3147,0,30,30,https://student-performance.k-lab.su/,0,0,357
+1793110564156,30720,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-40,text,false,,3147,0,30,30,https://student-performance.k-lab.su/,0,0,323
+1793110564786,30710,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-10,text,false,,3147,0,31,31,https://student-performance.k-lab.su/,0,0,319
+1793110565155,30694,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-41,text,false,,3147,0,31,31,https://student-performance.k-lab.su/,0,0,369
+1793110570758,30624,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-16,text,false,,3147,0,37,37,https://student-performance.k-lab.su/,0,0,284
+1793110571153,30669,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-47,text,false,,3147,0,37,37,https://student-performance.k-lab.su/,0,0,324
+1793110571828,30598,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-17,text,false,,3147,0,38,38,https://student-performance.k-lab.su/,0,0,276
+1793110572149,30697,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-48,text,false,,3147,0,38,38,https://student-performance.k-lab.su/,0,0,375
+1793110572870,30708,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-18,text,false,,3147,0,39,39,https://student-performance.k-lab.su/,0,0,370
+1793110573149,30637,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-49,text,false,,3147,0,39,39,https://student-performance.k-lab.su/,0,0,299
+1793110590419,30192,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-35,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,0
+1793110590434,30236,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-45,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,0
+1793110590461,30209,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-34,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,0
+1793110590493,30178,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-15,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,0
+1793110590508,30172,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-46,text,false,,3147,0,55,55,https://student-performance.k-lab.su/,0,0,0
+1793110590534,30152,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-4,text,false,,3147,0,55,55,https://student-performance.k-lab.su/,0,0,0
+1793110590508,30178,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-65,text,false,,3147,0,55,55,https://student-performance.k-lab.su/,0,0,0
+1793110590136,30689,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-66,text,false,,3147,0,55,55,https://student-performance.k-lab.su/,0,0,360
+1793110590435,30738,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-5,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,359
+1793110590793,30742,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-36,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,337
+1793110591135,30710,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-67,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,363
+1793110591449,30623,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-6,text,false,,3147,0,56,56,https://student-performance.k-lab.su/,0,0,287
+1793110591890,30634,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-37,text,false,,3147,0,57,57,https://student-performance.k-lab.su/,0,0,272
+1793110592141,30684,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-68,text,false,,3147,0,57,57,https://student-performance.k-lab.su/,0,0,322
+1793110592497,30711,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-7,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,334
+1793110592795,30620,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-38,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,267
+1793110593130,30713,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-69,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,370
+1793110593570,31125,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-8,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,751
+1793110594130,30672,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-70,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,318
+1793110594876,30715,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-40,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,334
+1793110595129,30673,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-71,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,332
+1793110594174,31676,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-39,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,291
+1793110595497,30669,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-10,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,313
+1793110594545,31693,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-9,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,1381
+1793110595850,30706,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-41,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,327
+1793110596118,30734,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-72,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,352
+1793110597118,30694,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-73,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,376
+1793110598115,30603,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-74,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,290
+1793110599123,30638,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-75,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,297
+1793110600116,30602,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-76,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,291
+1793110601112,30637,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-77,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,280
+1793110601383,30630,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-16,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,306
+1793110601823,30686,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-47,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,361
+1793110602118,30661,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-78,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,315
+1793110602428,30707,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-17,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,358
+1793110602847,30595,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-48,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,277
+1793110603112,30603,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-79,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,308
+1793110603579,30641,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-18,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,284
+1793110603787,30728,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-49,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,312
+1793110604111,30717,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-80,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,358
+1793110605114,30621,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-81,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,290
+1793110606115,30643,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-82,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,304
+1793110607104,30685,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-83,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,359
+1793110608104,30621,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-84,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,296
+1793110609103,30606,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-85,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,295
+1793110610105,30621,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-86,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,279
+1793110611108,30702,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-87,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,289
+1793110612109,30575,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-88,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,278
+1793110613107,30603,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-89,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,295
+1793110614105,30597,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-90,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,293
+1793110615101,30638,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-91,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,332
+1793110616100,30703,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-92,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,357
+1793110617099,30582,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-93,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,280
+1793110618097,30955,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-94,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,610
+1793110619100,30660,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-95,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,333
+1793110620101,30738,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-96,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,370
+1793110647682,3498,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,59,59,https://student-performance.k-lab.su/,3498,0,267
+1793110649761,1481,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,59,59,https://student-performance.k-lab.su/,1481,0,286
+1793110650840,449,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,59,59,https://student-performance.k-lab.su/,449,0,288
+1793110645740,5576,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,59,59,https://student-performance.k-lab.su/,5576,0,291
+1793110620611,30719,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-35,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,331
+1793110651180,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,59,59,https://student-performance.k-lab.su/,173,0,0
+1793110620671,30682,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-45,text,false,,3147,0,59,59,https://student-performance.k-lab.su/,0,0,316
+1793110639710,11656,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,58,58,https://student-performance.k-lab.su/,11656,0,279
+1793110646804,4588,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,58,58,https://student-performance.k-lab.su/,4588,0,284
+1793110620686,30705,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-65,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,332
+1793110620679,30712,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-46,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,339
+1793110620671,30720,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-15,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,346
+1793110651241,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,58,58,https://student-performance.k-lab.su/,165,0,0
+1793110620686,30741,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-4,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,373
+1793110643711,7732,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,58,58,https://student-performance.k-lab.su/,7732,0,359
+1793110651289,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,58,58,https://student-performance.k-lab.su/,177,0,0
+1793110651315,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,58,58,https://student-performance.k-lab.su/,165,0,0
+1793110651353,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,58,58,https://student-performance.k-lab.su/,149,0,0
+1793110651366,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,58,58,https://student-performance.k-lab.su/,161,0,0
+1793110651391,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,58,58,https://student-performance.k-lab.su/,165,0,0
+1793110651406,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,58,58,https://student-performance.k-lab.su/,171,0,0
+1793110620826,30751,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-66,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,382
+1793110651442,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,58,58,https://student-performance.k-lab.su/,159,0,0
+1793110651466,154,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,58,58,https://student-performance.k-lab.su/,154,0,0
+1793110651480,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,58,58,https://student-performance.k-lab.su/,161,0,0
+1793110651502,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,58,58,https://student-performance.k-lab.su/,157,0,0
+1793110651527,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,58,58,https://student-performance.k-lab.su/,168,0,0
+1793110651557,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,58,58,https://student-performance.k-lab.su/,159,0,0
+1793110632014,19736,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,58,58,https://student-performance.k-lab.su/,19736,0,275
+1793110651577,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,58,58,https://student-performance.k-lab.su/,172,0,0
+1793110651602,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,58,58,https://student-performance.k-lab.su/,166,0,0
+1793110631750,20019,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,58,58,https://student-performance.k-lab.su/,20019,0,341
+1793110649053,2716,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,58,58,https://student-performance.k-lab.su/,2716,0,517
+1793110651620,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,58,58,https://student-performance.k-lab.su/,170,0,0
+1793110651642,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,58,58,https://student-performance.k-lab.su/,165,0,0
+1793110651659,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,58,58,https://student-performance.k-lab.su/,148,0,0
+1793110621100,30723,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-97,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,360
+1793110651331,513,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,58,58,https://student-performance.k-lab.su/,512,0,347
+1793110651695,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,58,58,https://student-performance.k-lab.su/,170,0,0
+1793110651392,473,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,58,58,https://student-performance.k-lab.su/,473,0,305
+1793110651717,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,58,58,https://student-performance.k-lab.su/,163,0,0
+1793110621173,30707,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-5,text,false,,3147,0,58,58,https://student-performance.k-lab.su/,0,0,329
+1793110651392,506,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,58,58,https://student-performance.k-lab.su/,506,0,343
+1793110651392,506,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,58,58,https://student-performance.k-lab.su/,506,0,343
+1793110651749,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,58,58,https://student-performance.k-lab.su/,169,0,0
+1793110651749,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,58,58,https://student-performance.k-lab.su/,169,0,0
+1793110651769,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,58,58,https://student-performance.k-lab.su/,170,0,0
+1793110651428,512,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-4,text,false,,308,133,58,58,https://student-performance.k-lab.su/,512,0,341
+1793110651769,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,58,58,https://student-performance.k-lab.su/,170,0,0
+1793110651769,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,58,58,https://student-performance.k-lab.su/,170,0,0
+1793110651807,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,58,58,https://student-performance.k-lab.su/,147,0,0
+1793110651791,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,58,58,https://student-performance.k-lab.su/,163,0,0
+1793110651807,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,58,58,https://student-performance.k-lab.su/,165,0,0
+1793110651844,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,58,58,https://student-performance.k-lab.su/,171,0,0
+1793110651865,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,58,58,https://student-performance.k-lab.su/,150,0,0
+1793110651865,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,58,58,https://student-performance.k-lab.su/,164,0,0
+1793110651880,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,58,58,https://student-performance.k-lab.su/,167,0,0
+1793110651899,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-65,text,false,,308,133,58,58,https://student-performance.k-lab.su/,166,0,0
+1793110651899,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-15,text,false,,308,133,58,58,https://student-performance.k-lab.su/,166,0,0
+1793110651919,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,56,56,https://student-performance.k-lab.su/,170,0,0
+1793110651940,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-4,text,false,,308,133,56,56,https://student-performance.k-lab.su/,149,0,0
+1793110651919,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,56,56,https://student-performance.k-lab.su/,170,0,0
+1793110651940,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,56,56,https://student-performance.k-lab.su/,149,0,0
+1793110651578,511,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,56,56,https://student-performance.k-lab.su/,511,0,342
+1793110651940,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,55,55,https://student-performance.k-lab.su/,162,0,0
+1793110651940,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,55,55,https://student-performance.k-lab.su/,162,0,0
+1793110651954,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,55,55,https://student-performance.k-lab.su/,166,0,0
+1793110651954,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,55,55,https://student-performance.k-lab.su/,166,0,0
+1793110651973,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,55,55,https://student-performance.k-lab.su/,169,0,0
+1793110652015,153,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,55,55,https://student-performance.k-lab.su/,153,0,0
+1793110652015,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,55,55,https://student-performance.k-lab.su/,186,0,0
+1793110652029,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,55,55,https://student-performance.k-lab.su/,172,0,0
+1793110652047,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,55,55,https://student-performance.k-lab.su/,178,0,0
+1793110652089,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,55,55,https://student-performance.k-lab.su/,157,0,0
+1793110652089,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,55,55,https://student-performance.k-lab.su/,157,0,0
+1793110652089,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,55,55,https://student-performance.k-lab.su/,157,0,0
+1793110652089,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,55,55,https://student-performance.k-lab.su/,157,0,0
+1793110652102,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,55,55,https://student-performance.k-lab.su/,172,0,0
+1793110632510,19765,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,55,55,https://student-performance.k-lab.su/,19765,0,307
+1793110652102,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,55,55,https://student-performance.k-lab.su/,172,0,0
+1793110652120,179,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,55,55,https://student-performance.k-lab.su/,179,0,0
+1793110652120,179,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,55,55,https://student-performance.k-lab.su/,179,0,0
+1793110652142,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,55,55,https://student-performance.k-lab.su/,178,0,0
+1793110621534,30786,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-36,text,false,,3147,0,55,55,https://student-performance.k-lab.su/,0,0,388
+1793110652169,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,55,55,https://student-performance.k-lab.su/,180,0,0
+1793110651823,526,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,55,55,https://student-performance.k-lab.su/,526,0,346
+1793110652201,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,55,55,https://student-performance.k-lab.su/,172,0,0
+1793110652201,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,55,55,https://student-performance.k-lab.su/,172,0,0
+1793110644703,7692,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,55,55,https://student-performance.k-lab.su/,7692,0,329
+1793110652226,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,55,55,https://student-performance.k-lab.su/,168,0,0
+1793110640727,11668,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,55,55,https://student-performance.k-lab.su/,11668,0,298
+1793110651881,513,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-5,text,false,,308,133,55,55,https://student-performance.k-lab.su/,513,0,346
+1793110652247,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,55,55,https://student-performance.k-lab.su/,176,0,0
+1793110652247,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,55,55,https://student-performance.k-lab.su/,176,0,0
+1793110652247,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,55,55,https://student-performance.k-lab.su/,176,0,0
+1793110652247,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,55,55,https://student-performance.k-lab.su/,176,0,0
+1793110652274,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,55,55,https://student-performance.k-lab.su/,173,0,0
+1793110652274,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,55,55,https://student-performance.k-lab.su/,173,0,0
+1793110652274,194,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,55,55,https://student-performance.k-lab.su/,194,0,0
+1793110652300,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-93,text,false,,308,133,55,55,https://student-performance.k-lab.su/,168,0,0
+1793110652300,197,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,54,54,https://student-performance.k-lab.su/,197,0,0
+1793110652321,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,54,54,https://student-performance.k-lab.su/,176,0,0
+1793110652350,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,54,54,https://student-performance.k-lab.su/,172,0,0
+1793110652349,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,54,54,https://student-performance.k-lab.su/,173,0,0
+1793110652373,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,54,54,https://student-performance.k-lab.su/,169,0,0
+1793110652373,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,54,54,https://student-performance.k-lab.su/,169,0,0
+1793110652395,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-5,text,false,,308,133,54,54,https://student-performance.k-lab.su/,178,0,0
+1793110652395,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,54,54,https://student-performance.k-lab.su/,178,0,0
+1793110652395,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,54,54,https://student-performance.k-lab.su/,178,0,0
+1793110652395,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,54,54,https://student-performance.k-lab.su/,178,0,0
+1793110652423,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,54,54,https://student-performance.k-lab.su/,174,0,0
+1793110652423,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-95,text,false,,308,133,54,54,https://student-performance.k-lab.su/,174,0,0
+1793110652423,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,54,54,https://student-performance.k-lab.su/,174,0,0
+1793110652423,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,54,54,https://student-performance.k-lab.su/,174,0,0
+1793110652448,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,53,53,https://student-performance.k-lab.su/,167,0,0
+1793110652448,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,53,53,https://student-performance.k-lab.su/,167,0,0
+1793110621844,30803,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-67,text,false,,3147,0,53,53,https://student-performance.k-lab.su/,0,0,396
+1793110652469,204,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,53,53,https://student-performance.k-lab.su/,204,0,0
+1793110652498,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-96,text,false,,308,133,53,53,https://student-performance.k-lab.su/,175,0,0
+1793110652498,194,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-91,text,false,,308,133,52,52,https://student-performance.k-lab.su/,194,0,0
+1793110652542,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-85,text,false,,308,133,51,51,https://student-performance.k-lab.su/,182,0,0
+1793110652522,202,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,51,51,https://student-performance.k-lab.su/,202,0,0
+1793110652574,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-5,text,false,,308,133,50,50,https://student-performance.k-lab.su/,184,0,0
+1793110652542,216,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-35,text,false,,308,133,50,50,https://student-performance.k-lab.su/,216,0,0
+1793110652574,184,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,50,50,https://student-performance.k-lab.su/,184,0,0
+1793110652598,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-89,text,false,,308,133,49,49,https://student-performance.k-lab.su/,178,0,0
+1793110652598,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,49,49,https://student-performance.k-lab.su/,178,0,0
+1793110652598,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-16,text,false,,308,133,49,49,https://student-performance.k-lab.su/,178,0,0
+1793110632780,20019,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,47,47,https://student-performance.k-lab.su/,20019,0,295
+1793110652616,182,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,47,47,https://student-performance.k-lab.su/,182,0,0
+1793110652616,218,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,47,47,https://student-performance.k-lab.su/,218,0,0
+1793110652673,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,47,47,https://student-performance.k-lab.su/,177,0,0
+1793110622099,30750,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-98,text,false,,3147,0,47,47,https://student-performance.k-lab.su/,0,0,374
+1793110652321,553,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,47,47,https://student-performance.k-lab.su/,553,0,373
+1793110622072,30801,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-6,text,false,,3147,0,47,47,https://student-performance.k-lab.su/,0,0,396
+1793110652725,200,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,47,47,https://student-performance.k-lab.su/,200,0,0
+1793110652758,191,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,47,47,https://student-performance.k-lab.su/,191,0,0
+1793110652758,191,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-5,text,false,,308,133,47,47,https://student-performance.k-lab.su/,191,0,0
+1793110652799,194,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,47,47,https://student-performance.k-lab.su/,193,0,0
+1793110652776,217,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,47,47,https://student-performance.k-lab.su/,217,0,0
+1793110652799,194,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,47,47,https://student-performance.k-lab.su/,194,0,0
+1793110652834,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,47,47,https://student-performance.k-lab.su/,169,0,0
+1793110652850,215,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,47,47,https://student-performance.k-lab.su/,215,0,0
+1793110652874,197,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,47,47,https://student-performance.k-lab.su/,197,0,0
+1793110652522,554,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-46,text,false,,308,133,47,47,https://student-performance.k-lab.su/,554,0,0
+1793110652574,559,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-92,text,false,,308,133,46,46,https://student-performance.k-lab.su/,559,0,0
+1793110652950,192,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,45,45,https://student-performance.k-lab.su/,192,0,0
+1793110652950,196,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-5,text,false,,308,133,45,45,https://student-performance.k-lab.su/,196,0,0
+1793110652993,156,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,45,45,https://student-performance.k-lab.su/,156,0,0
+1793110652993,156,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,45,45,https://student-performance.k-lab.su/,156,0,0
+1793110653003,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-94,text,false,,308,133,45,45,https://student-performance.k-lab.su/,189,0,0
+1793110652647,545,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,45,45,https://student-performance.k-lab.su/,545,0,356
+1793110653065,199,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-77,text,false,,308,133,44,44,https://student-performance.k-lab.su/,199,0,0
+1793110633442,19851,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,43,43,https://student-performance.k-lab.su/,19851,0,400
+1793110633136,20161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,43,43,https://student-performance.k-lab.su/,20161,0,307
+1793110653149,191,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,43,43,https://student-performance.k-lab.su/,191,0,0
+1793110653149,219,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,43,43,https://student-performance.k-lab.su/,219,0,0
+1793110653192,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,43,43,https://student-performance.k-lab.su/,176,0,0
+1793110652851,563,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,43,43,https://student-performance.k-lab.su/,563,0,373
+1793110641811,11615,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,43,43,https://student-performance.k-lab.su/,11614,0,284
+1793110652874,569,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-6,text,false,,308,133,43,43,https://student-performance.k-lab.su/,569,0,391
+1793110653292,191,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,43,43,https://student-performance.k-lab.su/,191,0,0
+1793110622825,30660,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-68,text,false,,3147,0,43,43,https://student-performance.k-lab.su/,0,0,286
+1793110622523,30965,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-37,text,false,,3147,0,43,43,https://student-performance.k-lab.su/,0,0,303
+1793110652926,590,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,43,43,https://student-performance.k-lab.su/,590,0,0
+1793110653341,175,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-47,text,false,,308,133,43,43,https://student-performance.k-lab.su/,175,0,0
+1793110653368,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,42,42,https://student-performance.k-lab.su/,189,0,0
+1793110653368,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,42,42,https://student-performance.k-lab.su/,189,0,0
+1793110652993,570,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,42,42,https://student-performance.k-lab.su/,570,0,0
+1793110653425,206,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,42,42,https://student-performance.k-lab.su/,206,0,0
+1793110653484,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,42,42,https://student-performance.k-lab.su/,147,0,0
+1793110653444,187,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-6,text,false,,308,133,42,42,https://student-performance.k-lab.su/,187,0,0
+1793110652574,1070,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,42,42,https://student-performance.k-lab.su/,1070,0,0
+1793110653143,548,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,42,42,https://student-performance.k-lab.su/,548,0,0
+1793110653557,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,42,42,https://student-performance.k-lab.su/,147,0,0
+1793110653557,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,42,42,https://student-performance.k-lab.su/,147,0,0
+1793110653516,204,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,42,42,https://student-performance.k-lab.su/,203,0,0
+1793110653072,648,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,42,42,https://student-performance.k-lab.su/,647,0,0
+1793110653146,574,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-5,text,false,,308,133,42,42,https://student-performance.k-lab.su/,573,0,0
+1793110653563,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-66,text,false,,308,133,41,41,https://student-performance.k-lab.su/,163,0,0
+1793110623098,30675,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-99,text,false,,3147,0,40,40,https://student-performance.k-lab.su/,0,0,331
+1793110653632,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,40,40,https://student-performance.k-lab.su/,163,0,0
+1793110653632,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,40,40,https://student-performance.k-lab.su/,164,0,0
+1793110653645,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,40,40,https://student-performance.k-lab.su/,151,0,0
+1793110653632,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-6,text,false,,308,133,40,40,https://student-performance.k-lab.su/,164,0,0
+1793110633716,20088,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,40,40,https://student-performance.k-lab.su/,20088,0,333
+1793110653692,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,40,40,https://student-performance.k-lab.su/,150,0,0
+1793110653705,137,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,40,40,https://student-performance.k-lab.su/,137,0,0
+1793110653705,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,40,40,https://student-performance.k-lab.su/,149,0,0
+1793110653720,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,40,40,https://student-performance.k-lab.su/,151,0,0
+1793110653720,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,40,40,https://student-performance.k-lab.su/,151,0,0
+1793110623208,30688,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-7,text,false,,3147,0,40,40,https://student-performance.k-lab.su/,0,0,305
+1793110653296,620,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,40,40,https://student-performance.k-lab.su/,620,0,0
+1793110653796,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,40,40,https://student-performance.k-lab.su/,152,0,0
+1793110653796,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-6,text,false,,308,133,40,40,https://student-performance.k-lab.su/,152,0,0
+1793110653796,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,40,40,https://student-performance.k-lab.su/,152,0,0
+1793110653486,462,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,40,40,https://student-performance.k-lab.su/,462,0,312
+1793110653796,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,40,40,https://student-performance.k-lab.su/,152,0,0
+1793110653843,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,40,40,https://student-performance.k-lab.su/,148,0,0
+1793110653488,503,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,40,40,https://student-performance.k-lab.su/,503,0,356
+1793110653803,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,40,40,https://student-performance.k-lab.su/,188,0,0
+1793110653843,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,40,40,https://student-performance.k-lab.su/,148,0,0
+1793110653854,153,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,40,40,https://student-performance.k-lab.su/,153,0,0
+1793110653872,160,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,40,40,https://student-performance.k-lab.su/,160,0,0
+1793110653872,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,40,40,https://student-performance.k-lab.su/,177,0,0
+1793110653414,653,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,40,40,https://student-performance.k-lab.su/,653,0,0
+1793110653917,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,40,40,https://student-performance.k-lab.su/,165,0,0
+1793110653948,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,40,40,https://student-performance.k-lab.su/,158,0,0
+1793110653948,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,40,40,https://student-performance.k-lab.su/,158,0,0
+1793110653948,158,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-6,text,false,,308,133,40,40,https://student-performance.k-lab.su/,158,0,0
+1793110653948,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,40,40,https://student-performance.k-lab.su/,176,0,0
+1793110653948,176,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,40,40,https://student-performance.k-lab.su/,176,0,0
+1793110653991,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,40,40,https://student-performance.k-lab.su/,150,0,0
+1793110653991,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-78,text,false,,308,133,40,40,https://student-performance.k-lab.su/,150,0,0
+1793110653991,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,39,39,https://student-performance.k-lab.su/,167,0,0
+1793110653991,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-86,text,false,,308,133,39,39,https://student-performance.k-lab.su/,167,0,0
+1793110654007,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,38,38,https://student-performance.k-lab.su/,172,0,0
+1793110654033,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,38,38,https://student-performance.k-lab.su/,165,0,0
+1793110623415,30783,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-38,text,false,,3147,0,38,38,https://student-performance.k-lab.su/,0,0,365
+1793110654050,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-97,text,false,,308,133,38,38,https://student-performance.k-lab.su/,166,0,0
+1793110654067,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,37,37,https://student-performance.k-lab.su/,167,0,0
+1793110654082,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,37,37,https://student-performance.k-lab.su/,172,0,0
+1793110653774,480,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,37,37,https://student-performance.k-lab.su/,480,0,311
+1793110654107,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,37,37,https://student-performance.k-lab.su/,165,0,0
+1793110654107,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-6,text,false,,308,133,37,37,https://student-performance.k-lab.su/,165,0,0
+1793110654107,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,37,37,https://student-performance.k-lab.su/,165,0,0
+1793110654124,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,36,36,https://student-performance.k-lab.su/,167,0,0
+1793110654124,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,36,36,https://student-performance.k-lab.su/,167,0,0
+1793110654141,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,36,36,https://student-performance.k-lab.su/,166,0,0
+1793110634516,19815,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,36,36,https://student-performance.k-lab.su/,19815,0,309
+1793110634221,20110,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,36,36,https://student-performance.k-lab.su/,20110,0,353
+1793110642685,11646,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,36,36,https://student-performance.k-lab.su/,11646,0,271
+1793110654158,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,36,36,https://student-performance.k-lab.su/,172,0,0
+1793110654180,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-67,text,false,,308,133,36,36,https://student-performance.k-lab.su/,165,0,0
+1793110654198,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-36,text,false,,308,133,35,35,https://student-performance.k-lab.su/,167,0,0
+1793110654234,170,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,34,34,https://student-performance.k-lab.su/,170,0,0
+1793110653897,507,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-7,text,false,,308,133,34,34,https://student-performance.k-lab.su/,507,0,338
+1793110654254,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,34,34,https://student-performance.k-lab.su/,165,0,0
+1793110654255,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,34,34,https://student-performance.k-lab.su/,164,0,0
+1793110654272,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,34,34,https://student-performance.k-lab.su/,167,0,0
+1793110654272,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-48,text,false,,308,133,34,34,https://student-performance.k-lab.su/,167,0,0
+1793110654292,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,33,33,https://student-performance.k-lab.su/,164,0,0
+1793110654292,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,33,33,https://student-performance.k-lab.su/,164,0,0
+1793110654330,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,33,33,https://student-performance.k-lab.su/,148,0,0
+1793110654330,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,33,33,https://student-performance.k-lab.su/,148,0,0
+1793110654307,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,33,33,https://student-performance.k-lab.su/,171,0,0
+1793110654330,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,33,33,https://student-performance.k-lab.su/,163,0,0
+1793110654330,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,33,33,https://student-performance.k-lab.su/,163,0,0
+1793110654405,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-7,text,false,,308,133,33,33,https://student-performance.k-lab.su/,155,0,0
+1793110654405,163,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,33,33,https://student-performance.k-lab.su/,163,0,0
+1793110623843,30725,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-69,text,false,,3147,0,33,33,https://student-performance.k-lab.su/,0,0,313
+1793110654420,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,33,33,https://student-performance.k-lab.su/,167,0,0
+1793110654439,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,33,33,https://student-performance.k-lab.su/,148,0,0
+1793110654420,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,33,33,https://student-performance.k-lab.su/,167,0,0
+1793110654456,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-90,text,false,,308,133,33,33,https://student-performance.k-lab.su/,155,0,0
+1793110654456,179,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,32,32,https://student-performance.k-lab.su/,179,0,0
+1793110654478,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,32,32,https://student-performance.k-lab.su/,157,0,0
+1793110654478,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,32,32,https://student-performance.k-lab.su/,157,0,0
+1793110654478,157,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,32,32,https://student-performance.k-lab.su/,157,0,0
+1793110654494,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,32,32,https://student-performance.k-lab.su/,167,0,0
+1793110654494,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,32,32,https://student-performance.k-lab.su/,168,0,0
+1793110654561,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-7,text,false,,308,133,32,32,https://student-performance.k-lab.su/,150,0,0
+1793110654198,514,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,32,32,https://student-performance.k-lab.su/,514,0,335
+1793110654568,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,32,32,https://student-performance.k-lab.su/,167,0,0
+1793110654588,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-17,text,false,,308,133,32,32,https://student-performance.k-lab.su/,189,0,0
+1793110654588,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,32,32,https://student-performance.k-lab.su/,189,0,0
+1793110654588,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,32,32,https://student-performance.k-lab.su/,189,0,0
+1793110654635,153,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,31,31,https://student-performance.k-lab.su/,153,0,0
+1793110654635,153,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,31,31,https://student-performance.k-lab.su/,153,0,0
+1793110654635,153,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,31,31,https://student-performance.k-lab.su/,153,0,0
+1793110654635,160,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-87,text,false,,308,133,31,31,https://student-performance.k-lab.su/,160,0,0
+1793110624099,30710,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-100,text,false,,3147,0,30,30,https://student-performance.k-lab.su/,0,0,338
+1793110654662,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,30,30,https://student-performance.k-lab.su/,188,0,0
+1793110634829,20022,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,30,30,https://student-performance.k-lab.su/,20022,0,362
+1793110654662,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,30,30,https://student-performance.k-lab.su/,188,0,0
+1793110654712,146,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-7,text,false,,308,133,30,30,https://student-performance.k-lab.su/,146,0,0
+1793110654712,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,30,30,https://student-performance.k-lab.su/,152,0,0
+1793110654735,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,30,30,https://student-performance.k-lab.su/,190,0,0
+1793110654778,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,30,30,https://student-performance.k-lab.su/,147,0,0
+1793110654789,144,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,30,30,https://student-performance.k-lab.su/,144,0,0
+1793110654789,144,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,30,30,https://student-performance.k-lab.su/,144,0,0
+1793110654778,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,30,30,https://student-performance.k-lab.su/,155,0,0
+1793110654789,144,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,30,30,https://student-performance.k-lab.su/,144,0,0
+1793110654850,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,30,30,https://student-performance.k-lab.su/,149,0,0
+1793110654850,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-37,text,false,,308,133,30,30,https://student-performance.k-lab.su/,149,0,0
+1793110654850,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,30,30,https://student-performance.k-lab.su/,149,0,0
+1793110654858,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-7,text,false,,308,133,29,29,https://student-performance.k-lab.su/,149,0,0
+1793110654865,154,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,29,29,https://student-performance.k-lab.su/,154,0,0
+1793110654569,474,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,29,29,https://student-performance.k-lab.su/,474,0,302
+1793110654925,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-68,text,false,,308,133,29,29,https://student-performance.k-lab.su/,152,0,0
+1793110654925,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,29,29,https://student-performance.k-lab.su/,152,0,0
+1793110654934,143,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,29,29,https://student-performance.k-lab.su/,143,0,0
+1793110654934,143,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,29,29,https://student-performance.k-lab.su/,143,0,0
+1793110654934,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-79,text,false,,308,133,28,28,https://student-performance.k-lab.su/,147,0,0
+1793110654934,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,27,27,https://student-performance.k-lab.su/,159,0,0
+1793110655000,136,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,27,27,https://student-performance.k-lab.su/,136,0,0
+1793110655000,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,27,27,https://student-performance.k-lab.su/,151,0,0
+1793110655007,149,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-7,text,false,,308,133,27,27,https://student-performance.k-lab.su/,149,0,0
+1793110655020,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,26,26,https://student-performance.k-lab.su/,189,0,0
+1793110655043,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,26,26,https://student-performance.k-lab.su/,168,0,0
+1793110655077,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,26,26,https://student-performance.k-lab.su/,148,0,0
+1793110655077,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-98,text,false,,308,133,26,26,https://student-performance.k-lab.su/,148,0,0
+1793110655077,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,26,26,https://student-performance.k-lab.su/,148,0,0
+1793110655137,133,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-18,text,false,,308,133,25,25,https://student-performance.k-lab.su/,133,0,0
+1793110655094,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,24,24,https://student-performance.k-lab.su/,189,0,0
+1793110655151,143,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,24,24,https://student-performance.k-lab.su/,143,0,0
+1793110655209,147,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,24,24,https://student-performance.k-lab.su/,147,0,0
+1793110655212,156,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,24,24,https://student-performance.k-lab.su/,156,0,0
+1793110654810,558,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,24,24,https://student-performance.k-lab.su/,558,0,401
+1793110655226,142,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-49,text,false,,308,133,24,24,https://student-performance.k-lab.su/,142,0,0
+1793110655226,142,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,24,24,https://student-performance.k-lab.su/,142,0,0
+1793110624695,30724,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-8,text,false,,3147,0,23,23,https://student-performance.k-lab.su/,0,0,373
+1793110624802,30630,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-70,text,false,,3147,0,23,23,https://student-performance.k-lab.su/,0,0,278
+1793110655284,160,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,23,23,https://student-performance.k-lab.su/,160,0,0
+1793110655295,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,23,23,https://student-performance.k-lab.su/,161,0,0
+1793110655357,145,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,23,23,https://student-performance.k-lab.su/,145,0,0
+1793110655369,144,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-88,text,false,,308,133,23,23,https://student-performance.k-lab.su/,144,0,0
+1793110655369,151,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,22,22,https://student-performance.k-lab.su/,151,0,0
+1793110655369,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,22,22,https://student-performance.k-lab.su/,164,0,0
+1793110655444,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-99,text,false,,308,133,22,22,https://student-performance.k-lab.su/,140,0,0
+1793110655457,138,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,21,21,https://student-performance.k-lab.su/,138,0,0
+1793110655502,146,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-38,text,false,,308,133,21,21,https://student-performance.k-lab.su/,146,0,0
+1793110655521,148,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,20,20,https://student-performance.k-lab.su/,148,0,0
+1793110655534,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,20,20,https://student-performance.k-lab.su/,189,0,0
+1793110655596,153,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,20,20,https://student-performance.k-lab.su/,153,0,0
+1793110655670,134,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,20,20,https://student-performance.k-lab.su/,134,0,0
+1793110635736,20113,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,20,20,https://student-performance.k-lab.su/,20113,0,278
+1793110655724,150,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,20,20,https://student-performance.k-lab.su/,150,0,0
+1793110655421,453,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-8,text,false,,308,133,20,20,https://student-performance.k-lab.su/,453,0,304
+1793110655750,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,20,20,https://student-performance.k-lab.su/,140,0,0
+1793110655433,532,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-70,text,false,,308,133,20,20,https://student-performance.k-lab.su/,532,0,368
+1793110655804,201,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,20,20,https://student-performance.k-lab.su/,201,0,0
+1793110655874,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,20,20,https://student-performance.k-lab.su/,165,0,0
+1793110655874,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-8,text,false,,308,133,20,20,https://student-performance.k-lab.su/,165,0,0
+1793110655850,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,20,20,https://student-performance.k-lab.su/,189,0,0
+1793110655891,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-80,text,false,,308,133,20,20,https://student-performance.k-lab.su/,188,0,0
+1793110655966,196,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-70,text,false,,308,133,19,19,https://student-performance.k-lab.su/,196,0,0
+1793110656006,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-69,text,false,,308,133,19,19,https://student-performance.k-lab.su/,180,0,0
+1793110656039,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-8,text,false,,308,133,18,18,https://student-performance.k-lab.su/,188,0,0
+1793110656039,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,18,18,https://student-performance.k-lab.su/,188,0,0
+1793110656039,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,18,18,https://student-performance.k-lab.su/,188,0,0
+1793110625592,30635,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-40,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,337
+1793110625803,30686,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-71,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,350
+1793110625851,30695,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-39,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,333
+1793110626167,30705,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-10,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,335
+1793110626241,30659,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-9,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,323
+1793110626557,30733,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-41,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,364
+1793110626852,30692,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-72,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,317
+1793110627813,30753,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-73,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,365
+1793110628719,30565,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-74,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,272
+1793110629763,30553,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-75,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,273
+1793110630719,30626,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-76,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,330
+1793110636759,30736,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-82,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,363
+1793110637790,31254,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-83,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,917
+1793110638726,30752,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-84,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,363
+1793110656162,30171,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-70,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,0
+1793110656227,30154,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-81,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,0
+1793110656227,30155,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-8,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,0
+1793110656227,30179,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-100,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,0
+1793110656228,30668,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-40,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,336
+1793110656489,30704,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-71,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,339
+1793110656547,30715,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-39,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,328
+1793110656873,30664,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-10,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,341
+1793110656901,30722,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-9,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,392
+1793110657291,30721,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-41,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,378
+1793110657545,30688,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-72,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,330
+1793110658566,30583,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-73,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,278
+1793110659284,30571,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-74,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,268
+1793110660316,30654,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-75,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,279
+1793110661346,30668,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-76,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,365
+1793110667495,30669,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-82,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,358
+1793110669045,30558,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-83,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,264
+1793110669479,30581,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-84,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,278
+1793110686382,30717,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-8,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,399
+1793110686405,30696,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-100,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,376
+1793110686380,30775,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-81,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,417
+1793110686333,30903,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-70,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,530
+1793110686896,30615,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-40,text,false,,3147,0,18,18,https://student-performance.k-lab.su/,0,0,286
+1793110717157,524,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,18,18,https://student-performance.k-lab.su/,524,0,341
+1793110717101,580,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-8,text,false,,308,133,18,18,https://student-performance.k-lab.su/,580,0,397
+1793110717102,628,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-100,text,false,,308,133,17,17,https://student-performance.k-lab.su/,628,0,452
+1793110717238,509,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-70,text,false,,308,133,16,16,https://student-performance.k-lab.su/,509,0,329
+1793110717681,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,16,16,https://student-performance.k-lab.su/,140,0,0
+1793110687192,30703,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-71,text,false,,3147,0,16,16,https://student-performance.k-lab.su/,0,0,347
+1793110717748,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-70,text,false,,308,133,16,16,https://student-performance.k-lab.su/,189,0,0
+1793110717821,130,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,16,16,https://student-performance.k-lab.su/,130,0,0
+1793110687262,30735,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-39,text,false,,3147,0,16,16,https://student-performance.k-lab.su/,0,0,356
+1793110717937,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-70,text,false,,308,133,16,16,https://student-performance.k-lab.su/,180,0,0
+1793110717512,605,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-40,text,false,,308,133,16,16,https://student-performance.k-lab.su/,605,0,385
+1793110717951,166,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-81,text,false,,308,133,16,16,https://student-performance.k-lab.su/,166,0,0
+1793110687537,30642,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-10,text,false,,3147,0,15,15,https://student-performance.k-lab.su/,0,0,298
+1793110718118,173,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-70,text,false,,308,133,15,15,https://student-performance.k-lab.su/,173,0,0
+1793110718117,212,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-40,text,false,,308,133,14,14,https://student-performance.k-lab.su/,212,0,0
+1793110698165,20164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,14,14,https://student-performance.k-lab.su/,20164,0,326
+1793110717896,508,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-71,text,false,,308,133,14,14,https://student-performance.k-lab.su/,508,0,322
+1793110687622,30781,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-9,text,false,,3147,0,14,14,https://student-performance.k-lab.su/,0,0,398
+1793110718330,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-40,text,false,,308,133,14,14,https://student-performance.k-lab.su/,188,0,0
+1793110718330,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,14,14,https://student-performance.k-lab.su/,188,0,0
+1793110717999,519,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-39,text,false,,308,133,14,14,https://student-performance.k-lab.su/,519,0,332
+1793110718404,189,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-71,text,false,,308,133,14,14,https://student-performance.k-lab.su/,189,0,0
+1793110688012,30683,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-41,text,false,,3147,0,14,14,https://student-performance.k-lab.su/,0,0,273
+1793110718518,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-40,text,false,,308,133,14,14,https://student-performance.k-lab.su/,181,0,0
+1793110718518,185,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,14,14,https://student-performance.k-lab.su/,185,0,0
+1793110718518,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-39,text,false,,308,133,14,14,https://student-performance.k-lab.su/,190,0,0
+1793110718181,585,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-10,text,false,,308,133,14,14,https://student-performance.k-lab.su/,585,0,376
+1793110718593,174,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-71,text,false,,308,133,14,14,https://student-performance.k-lab.su/,174,0,0
+1793110718699,141,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-40,text,false,,308,133,14,14,https://student-performance.k-lab.su/,141,0,0
+1793110688232,30607,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-72,text,false,,3147,0,14,14,https://student-performance.k-lab.su/,0,0,290
+1793110718703,144,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,13,13,https://student-performance.k-lab.su/,144,0,0
+1793110718708,177,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-39,text,false,,308,133,13,13,https://student-performance.k-lab.su/,177,0,0
+1793110718767,139,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-71,text,false,,308,133,13,13,https://student-performance.k-lab.su/,139,0,0
+1793110718766,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-10,text,false,,308,133,13,13,https://student-performance.k-lab.su/,140,0,0
+1793110718404,557,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-9,text,false,,308,133,13,13,https://student-performance.k-lab.su/,557,0,368
+1793110718847,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,13,13,https://student-performance.k-lab.su/,188,0,0
+1793110718886,167,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-39,text,false,,308,133,13,13,https://student-performance.k-lab.su/,167,0,0
+1793110718906,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-10,text,false,,308,133,13,13,https://student-performance.k-lab.su/,188,0,0
+1793110718906,188,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-71,text,false,,308,133,13,13,https://student-performance.k-lab.su/,188,0,0
+1793110718962,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-9,text,false,,308,133,13,13,https://student-performance.k-lab.su/,155,0,0
+1793110718696,475,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-41,text,false,,308,133,13,13,https://student-performance.k-lab.su/,475,0,285
+1793110719036,155,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,13,13,https://student-performance.k-lab.su/,155,0,0
+1793110719054,172,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-39,text,false,,308,133,13,13,https://student-performance.k-lab.su/,172,0,0
+1793110719094,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-71,text,false,,308,133,12,12,https://student-performance.k-lab.su/,151,0,0
+1793110719094,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-10,text,false,,308,133,11,11,https://student-performance.k-lab.su/,171,0,0
+1793110719117,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-9,text,false,,308,133,10,10,https://student-performance.k-lab.su/,183,0,0
+1793110699603,19737,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,10,10,https://student-performance.k-lab.su/,19737,0,304
+1793110719171,169,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-41,text,false,,308,133,10,10,https://student-performance.k-lab.su/,169,0,0
+1793110718840,501,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-72,text,false,,308,133,10,10,https://student-performance.k-lab.su/,501,0,331
+1793110719191,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-82,text,false,,308,133,10,10,https://student-performance.k-lab.su/,183,0,0
+1793110719301,171,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-9,text,false,,308,133,9,9,https://student-performance.k-lab.su/,171,0,0
+1793110719341,165,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-72,text,false,,308,133,8,8,https://student-performance.k-lab.su/,165,0,0
+1793110719341,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-41,text,false,,308,133,8,8,https://student-performance.k-lab.su/,181,0,0
+1793110719341,181,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,8,8,https://student-performance.k-lab.su/,181,0,0
+1793110719507,152,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-72,text,false,,308,133,8,8,https://student-performance.k-lab.su/,152,0,0
+1793110719522,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-41,text,false,,308,133,8,8,https://student-performance.k-lab.su/,180,0,0
+1793110719522,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,8,8,https://student-performance.k-lab.su/,180,0,0
+1793110719660,134,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-72,text,false,,308,133,8,8,https://student-performance.k-lab.su/,134,0,0
+1793110689149,30670,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-73,text,false,,3147,0,8,8,https://student-performance.k-lab.su/,0,0,317
+1793110700060,19804,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,8,8,https://student-performance.k-lab.su/,19804,0,318
+1793110719702,162,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-41,text,false,,308,133,8,8,https://student-performance.k-lab.su/,162,0,0
+1793110719702,183,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,7,7,https://student-performance.k-lab.su/,183,0,0
+1793110719794,134,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-72,text,false,,308,133,7,7,https://student-performance.k-lab.su/,134,0,0
+1793110719864,141,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,7,7,https://student-performance.k-lab.su/,141,0,0
+1793110719885,142,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,7,7,https://student-performance.k-lab.su/,142,0,0
+1793110719929,139,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-72,text,false,,308,133,7,7,https://student-performance.k-lab.su/,139,0,0
+1793110720005,159,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,6,6,https://student-performance.k-lab.su/,159,0,0
+1793110720027,180,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,6,6,https://student-performance.k-lab.su/,180,0,0
+1793110719821,517,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-73,text,false,,308,133,6,6,https://student-performance.k-lab.su/,517,0,324
+1793110720164,178,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,6,6,https://student-performance.k-lab.su/,178,0,0
+1793110720208,139,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-83,text,false,,308,133,6,6,https://student-performance.k-lab.su/,139,0,0
+1793110720337,168,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-73,text,false,,308,133,5,5,https://student-performance.k-lab.su/,168,0,0
+1793110720341,164,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,5,5,https://student-performance.k-lab.su/,164,0,0
+1793110689855,30650,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-74,text,false,,3147,0,5,5,https://student-performance.k-lab.su/,0,0,324
+1793110720505,136,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-73,text,false,,308,133,5,5,https://student-performance.k-lab.su/,136,0,0
+1793110720505,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,5,5,https://student-performance.k-lab.su/,140,0,0
+1793110720642,132,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-73,text,false,,308,133,5,5,https://student-performance.k-lab.su/,132,0,0
+1793110720646,190,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-84,text,false,,308,133,5,5,https://student-performance.k-lab.su/,190,0,0
+1793110720774,136,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-73,text,false,,308,133,4,4,https://student-performance.k-lab.su/,136,0,0
+1793110720505,524,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-74,text,false,,308,133,4,4,https://student-performance.k-lab.su/,524,0,334
+1793110720910,133,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-73,text,false,,308,133,4,4,https://student-performance.k-lab.su/,133,0,0
+1793110721029,139,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-74,text,false,,308,133,3,3,https://student-performance.k-lab.su/,139,0,0
+1793110721168,139,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-74,text,false,,308,133,3,3,https://student-performance.k-lab.su/,139,0,0
+1793110721307,161,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-74,text,false,,308,133,3,3,https://student-performance.k-lab.su/,161,0,0
+1793110721468,139,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-74,text,false,,308,133,3,3,https://student-performance.k-lab.su/,139,0,0
+1793110690969,30677,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-75,text,false,,3147,0,3,3,https://student-performance.k-lab.su/,0,0,344
+1793110721608,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-74,text,false,,308,133,3,3,https://student-performance.k-lab.su/,140,0,0
+1793110692013,30585,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-76,text,false,,3147,0,2,2,https://student-performance.k-lab.su/,0,0,284
+1793110721646,30682,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-75,text,false,,3147,0,2,2,https://student-performance.k-lab.su/,0,0,342
+1793110722598,30651,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-76,text,false,,3147,0,2,2,https://student-performance.k-lab.su/,0,0,282
+1793110752329,30763,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-75,text,false,,3147,0,2,2,https://student-performance.k-lab.su/,0,0,467
+1793110783093,570,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-75,text,false,,308,133,2,2,https://student-performance.k-lab.su/,570,0,436
+1793110783664,134,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-75,text,false,,308,133,2,2,https://student-performance.k-lab.su/,134,0,0
+1793110753251,30572,GET /,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,100 пользователей × 10 итераций 1-76,text,false,,3147,0,2,2,https://student-performance.k-lab.su/,0,0,285
+1793110783798,134,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-75,text,false,,308,133,2,2,https://student-performance.k-lab.su/,134,0,0
+1793110783932,140,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-75,text,false,,308,133,2,2,https://student-performance.k-lab.su/,140,0,0
+1793110783824,505,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-76,text,false,,308,133,1,1,https://student-performance.k-lab.su/,505,0,327
+1793110784329,138,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-76,text,false,,308,133,1,1,https://student-performance.k-lab.su/,138,0,0
+1793110784467,186,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-76,text,false,,308,133,1,1,https://student-performance.k-lab.su/,186,0,0
+1793110784654,204,GET /,502,Bad Gateway,100 пользователей × 10 итераций 1-76,text,false,,308,133,1,1,https://student-performance.k-lab.su/,204,0,0
